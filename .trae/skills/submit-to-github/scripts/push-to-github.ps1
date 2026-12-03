@@ -3,7 +3,7 @@ param(
 )
 
 $ErrorActionPreference = "Continue"
-$repo = "git@github.com:xiaoanyyds78/Lbw.git"
+$repo = "ssh://git@ssh.github.com:443/xiaoanyyds78/Lbw.git"
 
 if (-not (Test-Path ".git")) {
     git init
