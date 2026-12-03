@@ -2,7 +2,7 @@ param(
     [string]$Message = "更新项目"
 )
 
-$ErrorActionPreference = "Stop"
+$ErrorActionPreference = "Continue"
 $repo = "git@github.com:xiaoanyyds78/Lbw.git"
 
 if (-not (Test-Path ".git")) {
@@ -11,17 +11,21 @@ if (-not (Test-Path ".git")) {
 }
 
 git add -A
+if ($LASTEXITCODE -ne 0) { throw "git add 失败" }
 
 $changes = git status --porcelain
 if ($changes) {
     git commit -m $Message
+    if ($LASTEXITCODE -ne 0) { throw "git commit 失败" }
 } else {
     Write-Host "没有需要提交的改动"
 }
 
-$current = git remote get-url origin 2>$null
-if ($current -ne $repo) {
-    git remote remove origin 2>$null
+$remotes = @(git remote)
+if ($remotes -contains "origin") {
+    $current = git remote get-url origin
+    if ($current -ne $repo) { git remote set-url origin $repo }
+} else {
     git remote add origin $repo
 }
 
