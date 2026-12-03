@@ -1,0 +1,384 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+body {
+    background-color: #f7f8f9;
+}
+
+.app-container {
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+    min-height: 100vh;
+    background-color: #f7f8f9;
+    position: relative;
+    padding-bottom: 80px;
+}
+
+/* 顶部导航栏 */
+.nav-header {
+    height: 50px;
+    background: linear-gradient(90deg, #3b82f6, #60a5fa);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px;
+    color: #ffffff;
+}
+
+.back-btn {
+    font-size: 28px;
+    color: #ffffff;
+    text-decoration: none;
+    line-height: 1;
+}
+
+.nav-title {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.search-icon {
+    font-size: 20px;
+}
+
+/* 学习进度总览 - 父相子绝 */
+.progress-overview {
+    margin: 12px;
+    background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+    border-radius: 16px;
+    padding: 20px 16px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    color: #ffffff;
+    position: relative;
+    overflow: hidden;
+}
+
+.progress-circle {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: conic-gradient(#ffffff 0deg 162deg, rgba(255,255,255,0.2) 162deg 360deg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.circle-inner {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background-color: #2563eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.circle-num {
+    font-size: 16px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.progress-info {
+    flex: 1;
+}
+
+.progress-title {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.progress-desc {
+    font-size: 13px;
+    opacity: 0.9;
+    margin-bottom: 10px;
+}
+
+.progress-tags {
+    display: flex;
+    gap: 8px;
+}
+
+.p-tag {
+    background-color: rgba(255,255,255,0.2);
+    padding: 3px 10px;
+    border-radius: 10px;
+    font-size: 12px;
+}
+
+/* 阶段标签栏 */
+.stage-tabs {
+    display: flex;
+    background-color: #ffffff;
+    margin: 0 12px;
+    border-radius: 12px;
+    padding: 4px;
+    margin-bottom: 16px;
+}
+
+.stage-item {
+    flex: 1;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 14px;
+    color: #666666;
+    border-radius: 10px;
+}
+
+.stage-item.active {
+    background-color: #3b82f6;
+    color: #ffffff;
+    font-weight: 500;
+}
+
+/* 板块标题 */
+.section-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #333333;
+    padding: 8px 16px 12px;
+}
+
+.title-dot {
+    width: 4px;
+    height: 16px;
+    background-color: #3b82f6;
+    border-radius: 2px;
+}
+
+/* 章节列表 */
+.chapter-list {
+    padding: 0 12px;
+    margin-bottom: 20px;
+}
+
+.chapter-item {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 14px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.ch-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    flex-shrink: 0;
+}
+
+.chapter-item.done .ch-icon {
+    background-color: #dcfce7;
+    color: #16a34a;
+}
+
+.chapter-item.current .ch-icon {
+    background-color: #dbeafe;
+    color: #3b82f6;
+}
+
+.chapter-item.locked .ch-icon {
+    background-color: #f3f4f6;
+    color: #9ca3af;
+}
+
+.ch-info {
+    flex: 1;
+}
+
+.ch-name {
+    font-size: 15px;
+    color: #333333;
+    margin-bottom: 4px;
+}
+
+.chapter-item.locked .ch-name {
+    color: #9ca3af;
+}
+
+.ch-meta {
+    font-size: 12px;
+    color: #999999;
+}
+
+.ch-status {
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.status-done {
+    background-color: #dcfce7;
+    color: #16a34a;
+}
+
+.status-current {
+    background-color: #dbeafe;
+    color: #3b82f6;
+    font-weight: 500;
+}
+
+.status-locked {
+    background-color: #f3f4f6;
+    color: #9ca3af;
+}
+
+/* 下一节预告 - 父相子绝 */
+.preview-card {
+    margin: 0 12px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 14px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: inherit;
+    -webkit-tap-highlight-color: transparent;
+    position: relative;
+}
+
+.preview-cover {
+    width: 70px;
+    height: 60px;
+    background: linear-gradient(135deg, #fbbf24, #f59e0b);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 1.3;
+    flex-shrink: 0;
+}
+
+.preview-info {
+    flex: 1;
+}
+
+.preview-name {
+    font-size: 15px;
+    color: #333333;
+    margin-bottom: 6px;
+}
+
+.preview-meta {
+    font-size: 12px;
+    color: #999999;
+}
+
+.preview-badge {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: #ef4444;
+    color: #ffffff;
+    font-size: 11px;
+    padding: 3px 10px;
+    border-radius: 0 12px 0 10px;
+}
+
+/* 底部导航栏 */
+.tab-bar {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 480px;
+    height: 62px;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-top: 1px solid #eeeeee;
+    z-index: 10;
+}
+
+.tab-bar a {
+    text-decoration: none;
+    color: inherit;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.tab-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    font-size: 12px;
+    color: #999999;
+}
+
+.tab-item.active {
+    color: #3b82f6;
+}
+
+.tab-icon {
+    font-size: 22px;
+}
+
+/* 二级功能导航 */
+.sub-nav {
+    display: flex;
+    background-color: #ffffff;
+    padding: 0 8px;
+    overflow-x: auto;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.sub-item {
+    padding: 12px 14px;
+    font-size: 14px;
+    color: #666666;
+    text-decoration: none;
+    white-space: nowrap;
+    position: relative;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.sub-item.active {
+    color: #3b82f6;
+    font-weight: 500;
+}
+
+.sub-item.active::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 24px;
+    height: 3px;
+    background-color: #3b82f6;
+    border-radius: 2px;
+}
+
+/* === iconfont 下导航图标（类名含姓名缩写lwb，SVG方式） === */
+.tab-icon-lwb {
+    font-size: 22px;
+    line-height: 1;
+    font-style: normal;
+    color: inherit;
+}

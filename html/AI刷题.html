@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>AI刷题</title>
+    <link rel="stylesheet" href="../css/AI刷题.css">
+    <link rel="stylesheet" href="../iconfont/iconfont.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- 顶部导航栏 -->
+        <div class="nav-header">
+            <a class="back-btn" href="首页.html">‹</a>
+            <span class="nav-title">AI智能刷题</span>
+            <div class="nav-right">
+                <span class="history-icon">📊</span>
+            </div>
+        </div>
+
+        <!-- 二级功能导航 -->
+        <div class="sub-nav">
+            <a class="sub-item" href="免费课.html">免费课</a>
+            <a class="sub-item active" href="AI刷题.html">AI刷题</a>
+            <a class="sub-item" href="系统课.html">系统课</a>
+            <a class="sub-item" href="模考.html">模考</a>
+            <a class="sub-item" href="购书.html">购书</a>
+        </div>
+
+        <!-- AI Banner -->
+        <div class="ai-banner">
+            <div class="banner-glow"></div>
+            <div class="banner-emoji">🤖</div>
+            <h2 class="banner-title">AI 智能出题</h2>
+            <p class="banner-desc">根据你的薄弱点，精准推题</p>
+            <div class="banner-tags">
+                <span class="tag">🧠 弱项识别</span>
+                <span class="tag">📈 难度自适应</span>
+                <span class="tag">🎯 考点追踪</span>
+            </div>
+        </div>
+
+        <!-- 数据概览 -->
+        <div class="data-row">
+            <div class="data-card">
+                <div class="data-num">128</div>
+                <div class="data-label">今日已练</div>
+            </div>
+            <div class="data-card">
+                <div class="data-num">87%</div>
+                <div class="data-label">正确率</div>
+            </div>
+            <div class="data-card">
+                <div class="data-num">23</div>
+                <div class="data-label">错题待攻克</div>
+            </div>
+        </div>
+
+        <!-- 功能入口 -->
+        <div class="section-title">
+            <span class="title-dot"></span>
+            <span>选择刷题模式</span>
+        </div>
+
+        <div class="mode-grid">
+            <a class="mode-card mode-1" href="刷题.html">
+                <div class="mode-icon">⚡</div>
+                <div class="mode-name">智能推荐</div>
+                <div class="mode-desc">AI推20题</div>
+            </a>
+            <a class="mode-card mode-2" href="刷题.html">
+                <div class="mode-icon">🎯</div>
+                <div class="mode-name">弱项突破</div>
+                <div class="mode-desc">针对性训练</div>
+            </a>
+            <a class="mode-card mode-3" href="刷题.html">
+                <div class="mode-icon">📅</div>
+                <div class="mode-name">每日一练</div>
+                <div class="mode-desc">打卡10题</div>
+            </a>
+            <a class="mode-card mode-4" href="刷题.html">
+                <div class="mode-icon">🔥</div>
+                <div class="mode-name">高频易错</div>
+                <div class="mode-desc">必刷50题</div>
+            </a>
+        </div>
+
+        <!-- 推荐题目 -->
+        <div class="section-title">
+            <span class="title-dot"></span>
+            <span>为你推荐</span>
+        </div>
+
+        <div class="question-list">
+            <a class="question-card" href="刷题.html">
+                <div class="q-tag tag-hard">难题</div>
+                <div class="q-content">
+                    <div class="q-subject">逻辑 · 分析推理</div>
+                    <div class="q-text">某单位有5个部门，已知：①甲部门不排在第一；②乙部门紧挨着丙部门…</div>
+                </div>
+                <div class="q-arrow">›</div>
+            </a>
+
+            <a class="question-card" href="刷题.html">
+                <div class="q-tag tag-mid">中等</div>
+                <div class="q-content">
+                    <div class="q-subject">数学 · 排列组合</div>
+                    <div class="q-text">从6名志愿者中选出4人分别从事翻译、导游、导购、保洁四项不同工作…</div>
+                </div>
+                <div class="q-arrow">›</div>
+            </a>
+
+            <a class="question-card" href="刷题.html">
+                <div class="q-tag tag-easy">基础</div>
+                <div class="q-content">
+                    <div class="q-subject">写作 · 论证有效性分析</div>
+                    <div class="q-text">分析下列论证中存在的缺陷和漏洞，选择若干要点，写一篇600字左右的文章…</div>
+                </div>
+                <div class="q-arrow">›</div>
+            </a>
+        </div>
+
+        <!-- 底部导航栏 -->
+        <div class="tab-bar">
+            <a class="tab-item" href="首页.html"><i class="iconfont icon-shouye tab-icon-lwb"></i>
+                <span>首页</span>
+            </a>
+            <a class="tab-item" href="我的课程.html"><i class="iconfont icon-bofang tab-icon-lwb"></i>
+                <span>我的课程</span>
+            </a>
+            <a class="tab-item active" href="刷题.html"><i class="iconfont icon-bianji tab-icon-lwb"></i>
+                <span>刷题</span>
+            </a>
+            <a class="tab-item" href="模考.html"><i class="iconfont icon-duigoux tab-icon-lwb"></i>
+                <span>模考</span>
+            </a>
+            <a class="tab-item" href="我的.html"><i class="iconfont icon-yonghu tab-icon-lwb"></i>
+                <span>我的</span>
+            </a>
+        </div>
+    </div>
+</body>
+</html>

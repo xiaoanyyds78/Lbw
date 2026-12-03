@@ -1,0 +1,329 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+body {
+    background-color: #f7f8f9;
+}
+
+.app-container {
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+    min-height: 100vh;
+    background-color: #f7f8f9;
+    position: relative;
+    padding-bottom: 80px;
+}
+
+/* 顶部导航栏 */
+.nav-header {
+    height: 50px;
+    background: linear-gradient(90deg, #22c55e, #4ade80);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px;
+    color: #ffffff;
+}
+
+.back-btn {
+    font-size: 28px;
+    color: #ffffff;
+    text-decoration: none;
+    line-height: 1;
+}
+
+.nav-title {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.cart-icon {
+    font-size: 20px;
+}
+
+/* 搜索栏 */
+.search-bar {
+    margin: 12px;
+    background-color: #ffffff;
+    border-radius: 22px;
+    padding: 10px 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.search-bar .search-icon {
+    font-size: 16px;
+}
+
+.search-placeholder {
+    font-size: 14px;
+    color: #999999;
+}
+
+/* 分类标签 */
+.category-tabs {
+    display: flex;
+    padding: 0 12px 12px;
+    gap: 10px;
+}
+
+.cat-item {
+    padding: 6px 16px;
+    border-radius: 16px;
+    background-color: #ffffff;
+    font-size: 14px;
+    color: #666666;
+}
+
+.cat-item.active {
+    background-color: #22c55e;
+    color: #ffffff;
+    font-weight: 500;
+}
+
+/* 促销Banner - 父相子绝 */
+.promo-banner {
+    margin: 0 12px 20px;
+    background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+    border-radius: 16px;
+    padding: 20px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #ffffff;
+    position: relative;
+    overflow: hidden;
+}
+
+.promo-tag {
+    display: inline-block;
+    background-color: #ef4444;
+    font-size: 12px;
+    padding: 3px 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.promo-title {
+    font-size: 22px;
+    font-weight: 800;
+    margin-bottom: 6px;
+}
+
+.promo-desc {
+    font-size: 13px;
+    opacity: 0.9;
+    margin-bottom: 12px;
+}
+
+.promo-price {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+}
+
+.price-now {
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.price-origin {
+    font-size: 13px;
+    text-decoration: line-through;
+    opacity: 0.7;
+}
+
+.promo-cover {
+    font-size: 64px;
+}
+
+/* 板块标题 */
+.section-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 17px;
+    font-weight: 500;
+    color: #333333;
+    padding: 0 16px 12px;
+}
+
+.title-dot {
+    width: 4px;
+    height: 16px;
+    background-color: #22c55e;
+    border-radius: 2px;
+}
+
+/* 图书列表 */
+.book-list {
+    padding: 0 12px;
+}
+
+.book-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 14px;
+    margin-bottom: 12px;
+    display: flex;
+    gap: 12px;
+    text-decoration: none;
+    color: inherit;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.book-cover {
+    width: 80px;
+    height: 110px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 1.3;
+    flex-shrink: 0;
+}
+
+.cover-a { background: linear-gradient(135deg, #3b82f6, #1d4ed8); }
+.cover-b { background: linear-gradient(135deg, #8b5cf6, #6d28d9); }
+.cover-c { background: linear-gradient(135deg, #f59e0b, #d97706); }
+.cover-d { background: linear-gradient(135deg, #06b6d4, #0891b2); }
+
+.book-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.book-name {
+    font-size: 15px;
+    color: #333333;
+    line-height: 1.4;
+    margin-bottom: 6px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.book-author {
+    font-size: 12px;
+    color: #999999;
+    margin-bottom: 4px;
+}
+
+.book-sales {
+    font-size: 12px;
+    color: #999999;
+    margin-bottom: 10px;
+}
+
+.book-bottom {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.book-price {
+    font-size: 18px;
+    font-weight: 700;
+    color: #ef4444;
+}
+
+.buy-btn {
+    background-color: #22c55e;
+    color: #ffffff;
+    font-size: 12px;
+    padding: 6px 12px;
+    border-radius: 14px;
+}
+
+/* 底部导航栏 */
+.tab-bar {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 480px;
+    height: 62px;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-top: 1px solid #eeeeee;
+    z-index: 10;
+}
+
+.tab-bar a {
+    text-decoration: none;
+    color: inherit;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.tab-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    font-size: 12px;
+    color: #999999;
+}
+
+.tab-icon {
+    font-size: 22px;
+}
+
+/* 二级功能导航 */
+.sub-nav {
+    display: flex;
+    background-color: #ffffff;
+    padding: 0 8px;
+    overflow-x: auto;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.sub-item {
+    padding: 12px 14px;
+    font-size: 14px;
+    color: #666666;
+    text-decoration: none;
+    white-space: nowrap;
+    position: relative;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.sub-item.active {
+    color: #22c55e;
+    font-weight: 500;
+}
+
+.sub-item.active::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 24px;
+    height: 3px;
+    background-color: #22c55e;
+    border-radius: 2px;
+}
+
+/* === iconfont 下导航图标（类名含姓名缩写lwb，SVG方式） === */
+.tab-icon-lwb {
+    font-size: 22px;
+    line-height: 1;
+    font-style: normal;
+    color: inherit;
+}

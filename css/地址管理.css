@@ -1,0 +1,81 @@
+* {
+    margin: 0; padding: 0; box-sizing: border-box;
+    font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+body { background-color: #f7f8f9; }
+
+.app-container {
+    width: 100%; max-width: 480px; margin: 0 auto;
+    min-height: 100vh; background-color: #f7f8f9;
+    position: relative; padding-bottom: 140px;
+}
+
+.nav-header {
+    height: 50px;
+    background: linear-gradient(90deg, #22c55e, #4ade80);
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 16px; color: #fff;
+}
+.back-btn { font-size: 28px; color: #fff; text-decoration: none; line-height: 1; }
+.nav-title { font-size: 18px; font-weight: 500; }
+.nav-right { font-size: 14px; }
+
+.addr-list { padding: 12px; }
+
+.addr-card {
+    background-color: #fff; border-radius: 12px; padding: 16px;
+    margin-bottom: 10px;
+}
+
+.addr-row {
+    display: flex; align-items: center; gap: 12px; margin-bottom: 8px;
+}
+.addr-name { font-size: 16px; font-weight: 600; color: #333; }
+.addr-phone { font-size: 14px; color: #666; }
+.default-tag {
+    background-color: #22c55e; color: #fff;
+    font-size: 11px; padding: 2px 8px; border-radius: 8px;
+}
+
+.addr-detail {
+    font-size: 14px; color: #666; line-height: 1.5; margin-bottom: 12px;
+}
+
+.addr-ops {
+    display: flex; gap: 20px; padding-top: 10px;
+    border-top: 1px solid #f5f5f5;
+}
+.op-btn { font-size: 13px; color: #999; }
+
+.add-btn-wrap {
+    position: fixed; bottom: 80px; left: 50%; transform: translateX(-50%);
+    width: 100%; max-width: 480px; padding: 0 16px;
+}
+.add-btn {
+    width: 100%; height: 46px;
+    background: linear-gradient(90deg, #22c55e, #4ade80);
+    color: #fff; border: none; border-radius: 23px;
+    font-size: 16px; font-weight: 500;
+}
+
+.tab-bar {
+    position: fixed; bottom: 0; left: 50%; transform: translateX(-50%);
+    width: 100%; max-width: 480px; height: 62px;
+    background-color: #fff; display: flex; justify-content: space-around; align-items: center;
+    border-top: 1px solid #eee; z-index: 10;
+}
+.tab-bar a { text-decoration: none; color: inherit; -webkit-tap-highlight-color: transparent; }
+.tab-item {
+    display: flex; flex-direction: column; align-items: center; gap: 2px;
+    font-size: 12px; color: #999;
+}
+.tab-item.active { color: #22c55e; }
+.tab-icon { font-size: 22px; }
+
+/* === iconfont 下导航图标（类名含姓名缩写lwb，SVG方式） === */
+.tab-icon-lwb {
+    font-size: 22px;
+    line-height: 1;
+    font-style: normal;
+    color: inherit;
+}

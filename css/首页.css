@@ -1,0 +1,393 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+}
+
+/* 主容器 - 模拟手机屏幕 */
+.app-container {
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+    min-height: 100vh;
+    background-color: #f8f9fa;
+    position: relative;
+    overflow: hidden;
+}
+
+/* 顶部状态栏 */
+.status-bar {
+    height: 32px;
+    background: linear-gradient(90deg, #ff4b2b, #ff7a5c);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 18px;
+    color: #ffffff;
+    font-size: 14px;
+}
+
+/* 顶部导航栏 */
+.nav-header {
+    height: 56px;
+    background: linear-gradient(90deg, #ff4b2b, #ff7a5c);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px;
+    color: #ffffff;
+    position: relative;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.nav-center {
+    font-size: 15px;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.nav-icon {
+    position: relative;
+    font-size: 20px;
+}
+
+.msg-badge {
+    position: absolute;
+    top: -4px;
+    right: -6px;
+    background-color: #ff2442;
+    color: #fff;
+    font-size: 10px;
+    padding: 1px 5px;
+    border-radius: 10px;
+    min-width: 16px;
+    text-align: center;
+}
+
+/* Banner区域 */
+.banner-section {
+    background: linear-gradient(180deg, #ff7a5c 0%, #e6f1ff 100%);
+    padding: 12px 16px 36px;
+    position: relative;
+}
+
+.banner-tabs {
+    display: flex;
+    gap: 36px;
+    color: #ffffff;
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+.banner-content {
+    position: relative;
+}
+
+.banner-title-main {
+    color: #1d6fff;
+    font-size: 34px;
+    font-weight: 800;
+    line-height: 1.15;
+}
+
+.banner-title-sub {
+    color: #1d6fff;
+    font-size: 28px;
+    font-weight: 800;
+    margin: 6px 0;
+    display: flex;
+    align-items: center;
+}
+
+.banner-tag {
+    background-color: #2563eb;
+    color: #fff;
+    font-size: 13px;
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-left: 10px;
+    font-weight: normal;
+}
+
+.banner-red-text {
+    color: #ff2e2e;
+    font-size: 26px;
+    font-weight: 800;
+    margin: 8px 0;
+}
+
+.banner-desc {
+    background-color: #ffffff;
+    display: inline-block;
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    color: #333333;
+}
+
+.banner-cat {
+    position: absolute;
+    right: 0;
+    bottom: -14px;
+    width: 110px;
+    height: 110px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 50px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* 功能导航区 */
+.func-nav {
+    background-color: #ffffff;
+    margin: 0 12px;
+    border-radius: 16px;
+    padding: 22px 0;
+    display: flex;
+    justify-content: space-around;
+    margin-top: -22px;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}
+
+.func-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #333333;
+}
+
+.func-icon {
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 22px;
+}
+
+.icon-free { background-color: #ff7a5c; }
+.icon-ai { background-color: #8b5cf6; }
+.icon-system { background-color: #3b82f6; }
+.icon-mock { background-color: #fbbf24; }
+.icon-book { background-color: #22c55e; }
+
+/* 课程推荐区 */
+.course-section {
+    background-color: #ffffff;
+    margin: 16px 12px;
+    border-radius: 16px;
+    padding: 20px 16px;
+}
+
+.section-title {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.title-dot {
+    width: 4px;
+    height: 18px;
+    background-color: #ff7a5c;
+    border-radius: 2px;
+}
+
+.course-card {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+}
+
+.course-cover {
+    width: 145px;
+    height: 95px;
+    background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+    border-radius: 8px;
+    position: relative;
+    flex-shrink: 0;
+    color: #ffffff;
+    padding: 10px;
+}
+
+.cover-title {
+    font-size: 17px;
+    font-weight: bold;
+    line-height: 1.3;
+}
+
+.cover-sub {
+    font-size: 12px;
+    margin-top: 6px;
+    background-color: #facc15;
+    color: #333;
+    display: inline-block;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.course-info {
+    flex: 1;
+}
+
+.course-name {
+    font-size: 16px;
+    color: #333333;
+    line-height: 1.4;
+    margin-bottom: 14px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.course-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.course-count {
+    font-size: 14px;
+    color: #666666;
+}
+
+.course-status {
+    color: #ff7a22;
+    font-weight: 500;
+    font-size: 15px;
+}
+
+/* 图书课程服务区 */
+.book-service {
+    background-color: #ffffff;
+    margin: 0 12px 80px;
+    border-radius: 16px;
+    padding: 20px 16px;
+    position: relative;
+}
+
+.service-btn {
+    position: absolute;
+    right: 16px;
+    top: 20px;
+    background-color: #ff9f29;
+    color: #ffffff;
+    padding: 6px 12px;
+    border-radius: 20px 20px 20px 0;
+    font-size: 13px;
+    text-align: center;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.service-card {
+    border-radius: 12px;
+    padding: 16px 12px;
+}
+
+.card-title {
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.card-num {
+    font-size: 34px;
+    font-weight: 800;
+    text-align: right;
+}
+
+.card-1 { background-color: #fef3c7; color: #d97706; }
+.card-2 { background-color: #f3e8ff; color: #7c3aed; }
+.card-3 { background-color: #dbeafe; color: #2563eb; }
+.card-4 { background-color: #dcfce7; color: #16a34a; }
+.card-5 { background-color: #ffedd5; color: #ea580c; }
+.card-6 { background-color: #fef3c7; color: #d97706; }
+
+/* 底部导航栏 */
+.tab-bar {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 480px;
+    height: 62px;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-top: 1px solid #eeeeee;
+    z-index: 10;
+}
+
+.tab-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    font-size: 12px;
+    color: #999999;
+}
+
+.tab-item.active {
+    color: #ff7a22;
+}
+
+.tab-icon {
+    font-size: 22px;
+}
+
+/* === 链接样式重置：让<a>标签与原<div>视觉一致 === */
+a {
+    text-decoration: none;
+    color: inherit;
+    -webkit-tap-highlight-color: transparent;
+}
+a.func-item,
+a.course-card,
+a.service-card,
+a.tab-item {
+    box-sizing: border-box;
+}
+
+/* === iconfont 下导航图标（类名含姓名缩写lwb，SVG方式） === */
+.tab-icon-lwb {
+    font-size: 22px;
+    line-height: 1;
+    font-style: normal;
+    color: inherit;
+}

@@ -1,0 +1,331 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+body {
+    background-color: #f7f8f9;
+}
+
+.app-container {
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+    min-height: 100vh;
+    background-color: #f7f8f9;
+    position: relative;
+    padding-bottom: 80px;
+}
+
+/* 顶部导航栏 */
+.nav-header {
+    height: 50px;
+    background: linear-gradient(90deg, #8b5cf6, #a855f7);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px;
+    color: #ffffff;
+}
+
+.back-btn {
+    font-size: 28px;
+    color: #ffffff;
+    text-decoration: none;
+    line-height: 1;
+}
+
+.nav-title {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.history-icon {
+    font-size: 20px;
+}
+
+/* AI Banner - 父相子绝 */
+.ai-banner {
+    margin: 12px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 16px;
+    padding: 24px 16px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    color: #ffffff;
+}
+
+.banner-glow {
+    position: absolute;
+    top: -40px;
+    right: -40px;
+    width: 120px;
+    height: 120px;
+    background: radial-gradient(circle, rgba(255,255,255,0.3) 0%, transparent 70%);
+    border-radius: 50%;
+}
+
+.banner-emoji {
+    font-size: 48px;
+    margin-bottom: 8px;
+}
+
+.banner-title {
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.banner-desc {
+    font-size: 13px;
+    opacity: 0.9;
+    margin-bottom: 16px;
+}
+
+.banner-tags {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.banner-tags .tag {
+    background-color: rgba(255,255,255,0.2);
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+}
+
+/* 数据概览 */
+.data-row {
+    display: flex;
+    gap: 10px;
+    padding: 0 12px;
+    margin-bottom: 20px;
+}
+
+.data-card {
+    flex: 1;
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 14px 8px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+}
+
+.data-num {
+    font-size: 22px;
+    font-weight: 700;
+    color: #8b5cf6;
+    margin-bottom: 4px;
+}
+
+.data-label {
+    font-size: 12px;
+    color: #999999;
+}
+
+/* 板块标题 */
+.section-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 17px;
+    font-weight: 500;
+    color: #333333;
+    padding: 8px 16px 12px;
+}
+
+.title-dot {
+    width: 4px;
+    height: 16px;
+    background-color: #8b5cf6;
+    border-radius: 2px;
+}
+
+/* 刷题模式网格 */
+.mode-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    padding: 0 12px;
+    margin-bottom: 20px;
+}
+
+.mode-card {
+    background-color: #ffffff;
+    border-radius: 14px;
+    padding: 18px 14px;
+    text-decoration: none;
+    color: inherit;
+    -webkit-tap-highlight-color: transparent;
+    position: relative;
+    overflow: hidden;
+}
+
+.mode-icon {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.mode-name {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333333;
+    margin-bottom: 4px;
+}
+
+.mode-desc {
+    font-size: 12px;
+    color: #999999;
+}
+
+.mode-1 { background: linear-gradient(135deg, #ede9fe, #ddd6fe); }
+.mode-2 { background: linear-gradient(135deg, #fef3c7, #fde68a); }
+.mode-3 { background: linear-gradient(135deg, #dbeafe, #bfdbfe); }
+.mode-4 { background: linear-gradient(135deg, #fee2e2, #fecaca); }
+
+/* 题目列表 */
+.question-list {
+    padding: 0 12px;
+}
+
+.question-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 14px;
+    margin-bottom: 10px;
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    text-decoration: none;
+    color: inherit;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.q-tag {
+    flex-shrink: 0;
+    font-size: 11px;
+    padding: 3px 8px;
+    border-radius: 8px;
+    margin-top: 2px;
+}
+
+.tag-hard { background-color: #fee2e2; color: #dc2626; }
+.tag-mid { background-color: #fef3c7; color: #d97706; }
+.tag-easy { background-color: #dcfce7; color: #16a34a; }
+
+.q-content {
+    flex: 1;
+}
+
+.q-subject {
+    font-size: 12px;
+    color: #8b5cf6;
+    margin-bottom: 6px;
+    font-weight: 500;
+}
+
+.q-text {
+    font-size: 14px;
+    color: #333333;
+    line-height: 1.5;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.q-arrow {
+    color: #cccccc;
+    font-size: 22px;
+    flex-shrink: 0;
+    line-height: 1;
+}
+
+/* 底部导航栏 */
+.tab-bar {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 480px;
+    height: 62px;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-top: 1px solid #eeeeee;
+    z-index: 10;
+}
+
+.tab-bar a {
+    text-decoration: none;
+    color: inherit;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.tab-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    font-size: 12px;
+    color: #999999;
+}
+
+.tab-item.active {
+    color: #8b5cf6;
+}
+
+.tab-icon {
+    font-size: 22px;
+}
+
+/* 二级功能导航 */
+.sub-nav {
+    display: flex;
+    background-color: #ffffff;
+    padding: 0 8px;
+    overflow-x: auto;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.sub-item {
+    padding: 12px 14px;
+    font-size: 14px;
+    color: #666666;
+    text-decoration: none;
+    white-space: nowrap;
+    position: relative;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.sub-item.active {
+    color: #8b5cf6;
+    font-weight: 500;
+}
+
+.sub-item.active::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 24px;
+    height: 3px;
+    background-color: #8b5cf6;
+    border-radius: 2px;
+}
+
+/* === iconfont 下导航图标（类名含姓名缩写lwb，SVG方式） === */
+.tab-icon-lwb {
+    font-size: 22px;
+    line-height: 1;
+    font-style: normal;
+    color: inherit;
+}

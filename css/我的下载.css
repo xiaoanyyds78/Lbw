@@ -1,0 +1,262 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+body {
+    background-color: #f7f8f9;
+}
+
+.app-container {
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+    min-height: 100vh;
+    background-color: #f7f8f9;
+    position: relative;
+    padding-bottom: 80px;
+}
+
+/* 顶部导航栏 */
+.nav-header {
+    height: 50px;
+    background: linear-gradient(90deg, #f59e0b, #fbbf24);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px;
+    color: #ffffff;
+}
+
+.back-btn {
+    font-size: 28px;
+    color: #ffffff;
+    text-decoration: none;
+    line-height: 1;
+}
+
+.nav-title {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.nav-right {
+    font-size: 14px;
+}
+
+/* 分类标签 */
+.type-tabs {
+    display: flex;
+    background-color: #ffffff;
+    padding: 0 16px;
+    gap: 24px;
+    height: 44px;
+    align-items: center;
+}
+
+.type-item {
+    font-size: 15px;
+    color: #666666;
+    position: relative;
+    padding: 4px 0;
+}
+
+.type-item.active {
+    color: #f59e0b;
+    font-weight: 500;
+}
+
+.type-item.active::after {
+    content: "";
+    position: absolute;
+    bottom: -4px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 24px;
+    height: 3px;
+    background-color: #f59e0b;
+    border-radius: 2px;
+}
+
+/* 存储提示 */
+.storage-tip {
+    margin: 12px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 14px 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.storage-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.storage-label {
+    font-size: 12px;
+    color: #999999;
+}
+
+.storage-size {
+    font-size: 15px;
+    font-weight: 600;
+    color: #333333;
+}
+
+.storage-bar {
+    flex: 1;
+    height: 6px;
+    background-color: #f0f0f0;
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.storage-inner {
+    width: 35%;
+    height: 100%;
+    background: linear-gradient(90deg, #f59e0b, #fbbf24);
+    border-radius: 3px;
+}
+
+.storage-clear {
+    font-size: 12px;
+    color: #f59e0b;
+    flex-shrink: 0;
+}
+
+/* 板块标题 */
+.section-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #333333;
+    padding: 8px 16px 12px;
+}
+
+.title-dot {
+    width: 4px;
+    height: 16px;
+    background-color: #f59e0b;
+    border-radius: 2px;
+}
+
+/* 文件列表 */
+.file-list {
+    padding: 0 12px;
+}
+
+.file-item {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 14px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.file-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    flex-shrink: 0;
+}
+
+.icon-video { background-color: #dbeafe; }
+.icon-doc { background-color: #dcfce7; }
+.icon-audio { background-color: #fce7f3; }
+
+.file-info {
+    flex: 1;
+}
+
+.file-name {
+    font-size: 14px;
+    color: #333333;
+    margin-bottom: 4px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.file-meta {
+    font-size: 12px;
+    color: #999999;
+}
+
+.file-status {
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.status-done {
+    background-color: #f0f0f0;
+    color: #999999;
+}
+
+.status-downloading {
+    background-color: #fef3c7;
+    color: #d97706;
+    font-weight: 500;
+}
+
+/* 底部导航栏 */
+.tab-bar {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 480px;
+    height: 62px;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-top: 1px solid #eeeeee;
+    z-index: 10;
+}
+
+.tab-bar a {
+    text-decoration: none;
+    color: inherit;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.tab-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    font-size: 12px;
+    color: #999999;
+}
+
+.tab-item.active {
+    color: #f59e0b;
+}
+
+.tab-icon {
+    font-size: 22px;
+}
+
+/* === iconfont 下导航图标（类名含姓名缩写lwb，SVG方式） === */
+.tab-icon-lwb {
+    font-size: 22px;
+    line-height: 1;
+    font-style: normal;
+    color: inherit;
+}
