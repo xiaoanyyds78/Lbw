@@ -1,84 +1,89 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
+<!-- 姓名：柳博文 | 学号：24002120602 | 时间：2026-12-04 | 大模型：DeepSeek-V4.1-Flash -->
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>我的证书</title>
     <link rel="stylesheet" href="../css/我的证书.css">
+    <link rel="stylesheet" href="../css/lbw_mobile_frame.css">
     <link rel="stylesheet" href="../fonts/iconfont.css">
 </head>
-<body>
-    <div class="app-container">
+<body data-lbw-page="certificates">
+    <div class="lbw_app-container">
         <!-- 顶部导航栏 -->
-        <div class="nav-header">
-            <a class="back-btn" href="我的.html">‹</a>
-            <span class="nav-title">我的证书</span>
-            <span class="nav-right">分享</span>
+        <div class="lbw_nav-header">
+            <a class="lbw_back-btn" href="我的.html">‹</a>
+            <span class="lbw_nav-title">我的证书</span>
+            <span class="lbw_nav-right">分享</span>
         </div>
 
         <!-- 证书总数 -->
-        <div class="cert-summary">
-            <div class="summary-num">3</div>
-            <div class="summary-label">已获得证书</div>
+        <div class="lbw_cert-summary">
+            <div class="lbw_summary-num" id="lbw_cert_count">3</div>
+            <div class="lbw_summary-label">已获得证书</div>
         </div>
 
         <!-- 证书列表 -->
-        <div class="cert-list">
-            <div class="cert-card">
-                <div class="cert-cover cert-1">
-                    <div class="cert-medal">🏆</div>
-                    <div class="cert-title">基础阶段结业证书</div>
+        <div class="lbw_cert-list" id="lbw_cert_list">
+            <div class="lbw_cert-card">
+                <div class="lbw_cert-cover lbw_cert-1">
+                    <div class="lbw_cert-medal">🏆</div>
+                    <div class="lbw_cert-title">基础阶段结业证书</div>
                 </div>
-                <div class="cert-info">
-                    <div class="cert-name">管综逻辑基础班结业</div>
-                    <div class="cert-date">获得日期：2026-09-28</div>
-                    <div class="cert-no">证书编号：LEXM20260928001</div>
-                </div>
-            </div>
-
-            <div class="cert-card">
-                <div class="cert-cover cert-2">
-                    <div class="cert-medal">🎖️</div>
-                    <div class="cert-title">单词打卡挑战赛</div>
-                </div>
-                <div class="cert-info">
-                    <div class="cert-name">英语词汇打卡30天勋章</div>
-                    <div class="cert-date">获得日期：2026-09-15</div>
-                    <div class="cert-no">证书编号：LEXM20260915002</div>
+                <div class="lbw_cert-info">
+                    <div class="lbw_cert-name">管综逻辑基础班结业</div>
+                    <div class="lbw_cert-date">获得日期：2026-09-28</div>
+                    <div class="lbw_cert-no">证书编号：LEXM20260928001</div>
                 </div>
             </div>
 
-            <div class="cert-card">
-                <div class="cert-cover cert-3">
-                    <div class="cert-medal">📜</div>
-                    <div class="cert-title">模考优秀奖</div>
+            <div class="lbw_cert-card">
+                <div class="lbw_cert-cover lbw_cert-2">
+                    <div class="lbw_cert-medal">🎖️</div>
+                    <div class="lbw_cert-title">单词打卡挑战赛</div>
                 </div>
-                <div class="cert-info">
-                    <div class="cert-name">第4次万人模考管综前10%</div>
-                    <div class="cert-date">获得日期：2026-09-08</div>
-                    <div class="cert-no">证书编号：LEXM20260908003</div>
+                <div class="lbw_cert-info">
+                    <div class="lbw_cert-name">英语词汇打卡30天勋章</div>
+                    <div class="lbw_cert-date">获得日期：2026-09-15</div>
+                    <div class="lbw_cert-no">证书编号：LEXM20260915002</div>
+                </div>
+            </div>
+
+            <div class="lbw_cert-card">
+                <div class="lbw_cert-cover lbw_cert-3">
+                    <div class="lbw_cert-medal">📜</div>
+                    <div class="lbw_cert-title">模考优秀奖</div>
+                </div>
+                <div class="lbw_cert-info">
+                    <div class="lbw_cert-name">第4次万人模考管综前10%</div>
+                    <div class="lbw_cert-date">获得日期：2026-09-08</div>
+                    <div class="lbw_cert-no">证书编号：LEXM20260908003</div>
                 </div>
             </div>
         </div>
 
         <!-- 底部导航栏 -->
-        <div class="tab-bar">
-            <a class="tab-item" href="首页.html"><i class="iconfont icon-shouye tab-icon-lwb"></i>
+        <div class="lbw_tab-bar">
+            <a class="lbw_tab-item" href="首页.html"><i class="iconfont icon-shouye lbw_tab-icon-lwb"></i>
                 <span>首页</span>
             </a>
-            <a class="tab-item" href="我的课程.html"><i class="iconfont icon-bofang tab-icon-lwb"></i>
+            <a class="lbw_tab-item" href="我的课程.html"><i class="iconfont icon-bofang lbw_tab-icon-lwb"></i>
                 <span>我的课程</span>
             </a>
-            <a class="tab-item" href="刷题.html"><i class="iconfont icon-bianji tab-icon-lwb"></i>
+            <a class="lbw_tab-item" href="刷题.html"><i class="iconfont icon-bianji lbw_tab-icon-lwb"></i>
                 <span>刷题</span>
             </a>
-            <a class="tab-item" href="模考.html"><i class="iconfont icon-duigoux tab-icon-lwb"></i>
+            <a class="lbw_tab-item" href="模考.html"><i class="iconfont icon-duigoux lbw_tab-icon-lwb"></i>
                 <span>模考</span>
             </a>
-            <a class="tab-item active" href="我的.html"><i class="iconfont icon-yonghu tab-icon-lwb"></i>
+            <a class="lbw_tab-item lbw_active" href="我的.html"><i class="iconfont icon-yonghu lbw_tab-icon-lwb"></i>
                 <span>我的</span>
             </a>
         </div>
     </div>
+    <!-- 页面动态数据 -->
+    <script src="../js/lbw_api.js"></script>
+    <script src="../js/lbw_assets.js"></script>
 </body>
 </html>

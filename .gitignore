@@ -5,6 +5,9 @@ node_modules/
 .env
 .env.*
 
+# 工具生成的分享压缩包
+.trae-html-share-packages/
+
 # 日志与系统缓存
 *.log
 npm-debug.log*

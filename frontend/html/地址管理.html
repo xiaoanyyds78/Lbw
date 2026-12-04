@@ -1,84 +1,117 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
+<!-- 姓名：柳博文 | 学号：24002120602 | 时间：2026-12-04 | 大模型：DeepSeek-V4.1-Flash -->
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>地址管理</title>
     <link rel="stylesheet" href="../css/地址管理.css">
+    <link rel="stylesheet" href="../css/lbw_mobile_frame.css">
     <link rel="stylesheet" href="../fonts/iconfont.css">
 </head>
-<body>
-    <div class="app-container">
+<body data-lbw-page="addresses">
+    <div class="lbw_app-container">
         <!-- 顶部导航栏 -->
-        <div class="nav-header">
-            <a class="back-btn" href="我的.html">‹</a>
-            <span class="nav-title">地址管理</span>
-            <span class="nav-right">编辑</span>
+        <div class="lbw_nav-header">
+            <a class="lbw_back-btn" href="我的.html">‹</a>
+            <span class="lbw_nav-title">地址管理</span>
+            <span class="lbw_nav-right">编辑</span>
         </div>
 
         <!-- 地址列表 -->
-        <div class="addr-list">
-            <div class="addr-card">
-                <div class="addr-row">
-                    <span class="addr-name">张三</span>
-                    <span class="addr-phone">138****8888</span>
-                    <span class="default-tag">默认</span>
+        <div class="lbw_addr-list" id="lbw_address_list">
+            <div class="lbw_addr-card">
+                <div class="lbw_addr-row">
+                    <span class="lbw_addr-name">张三</span>
+                    <span class="lbw_addr-phone">138****8888</span>
+                    <span class="lbw_default-tag">默认</span>
                 </div>
-                <div class="addr-detail">辽宁省大连市甘井子区凌海街道123号 乐学喵大厦10层</div>
-                <div class="addr-ops">
-                    <span class="op-btn">✏️ 编辑</span>
-                    <span class="op-btn">🗑️ 删除</span>
-                </div>
-            </div>
-
-            <div class="addr-card">
-                <div class="addr-row">
-                    <span class="addr-name">李四</span>
-                    <span class="addr-phone">159****6666</span>
-                </div>
-                <div class="addr-detail">北京市海淀区中关村大街59号 人民大学家属区3号楼</div>
-                <div class="addr-ops">
-                    <span class="op-btn">✏️ 编辑</span>
-                    <span class="op-btn">🗑️ 删除</span>
+                <div class="lbw_addr-detail">辽宁省大连市甘井子区凌海街道123号 乐学喵大厦10层</div>
+                <div class="lbw_addr-ops">
+                    <span class="lbw_op-btn">✏️ 编辑</span>
+                    <span class="lbw_op-btn">🗑️ 删除</span>
                 </div>
             </div>
 
-            <div class="addr-card">
-                <div class="addr-row">
-                    <span class="addr-name">王五</span>
-                    <span class="addr-phone">186****3333</span>
+            <div class="lbw_addr-card">
+                <div class="lbw_addr-row">
+                    <span class="lbw_addr-name">李四</span>
+                    <span class="lbw_addr-phone">159****6666</span>
                 </div>
-                <div class="addr-detail">上海市浦东新区张江高科技园区博云路2号 606室</div>
-                <div class="addr-ops">
-                    <span class="op-btn">✏️ 编辑</span>
-                    <span class="op-btn">🗑️ 删除</span>
+                <div class="lbw_addr-detail">北京市海淀区中关村大街59号 人民大学家属区3号楼</div>
+                <div class="lbw_addr-ops">
+                    <span class="lbw_op-btn">✏️ 编辑</span>
+                    <span class="lbw_op-btn">🗑️ 删除</span>
+                </div>
+            </div>
+
+            <div class="lbw_addr-card">
+                <div class="lbw_addr-row">
+                    <span class="lbw_addr-name">王五</span>
+                    <span class="lbw_addr-phone">186****3333</span>
+                </div>
+                <div class="lbw_addr-detail">上海市浦东新区张江高科技园区博云路2号 606室</div>
+                <div class="lbw_addr-ops">
+                    <span class="lbw_op-btn">✏️ 编辑</span>
+                    <span class="lbw_op-btn">🗑️ 删除</span>
                 </div>
             </div>
         </div>
 
         <!-- 新增地址按钮 -->
-        <div class="add-btn-wrap">
-            <button class="add-btn">+ 新增收货地址</button>
+        <div class="lbw_add-btn-wrap">
+            <button class="lbw_add-btn" id="lbw_add_address">+ 新增收货地址</button>
+        </div>
+
+        <!-- 新增 / 编辑地址弹层 -->
+        <div class="lbw_addr-modal" id="lbw_addr_modal">
+            <div class="lbw_addr-mask"></div>
+            <div class="lbw_addr-panel">
+                <div class="lbw_addr-panel-title" id="lbw_addr_panel_title">新增收货地址</div>
+                <div class="lbw_addr-field">
+                    <span class="lbw_addr-field-label">收货人</span>
+                    <input class="lbw_addr-input" id="lbw_addr_name" type="text" placeholder="请输入收货人姓名">
+                </div>
+                <div class="lbw_addr-field">
+                    <span class="lbw_addr-field-label">手机号</span>
+                    <input class="lbw_addr-input" id="lbw_addr_phone" type="tel" maxlength="11" placeholder="请输入11位手机号">
+                </div>
+                <div class="lbw_addr-field">
+                    <span class="lbw_addr-field-label">详细地址</span>
+                    <textarea class="lbw_addr-input" id="lbw_addr_detail" placeholder="省市区 + 街道门牌号"></textarea>
+                </div>
+                <label class="lbw_addr-default-row">
+                    <input type="checkbox" id="lbw_addr_default">
+                    <span>设为默认地址</span>
+                </label>
+                <div class="lbw_addr-panel-ops">
+                    <button class="lbw_addr-panel-btn lbw_addr-cancel" id="lbw_addr_cancel">取消</button>
+                    <button class="lbw_addr-panel-btn lbw_addr-save" id="lbw_addr_save">保存</button>
+                </div>
+            </div>
         </div>
 
         <!-- 底部导航栏 -->
-        <div class="tab-bar">
-            <a class="tab-item" href="首页.html"><i class="iconfont icon-shouye tab-icon-lwb"></i>
+        <div class="lbw_tab-bar">
+            <a class="lbw_tab-item" href="首页.html"><i class="iconfont icon-shouye lbw_tab-icon-lwb"></i>
                 <span>首页</span>
             </a>
-            <a class="tab-item" href="我的课程.html"><i class="iconfont icon-bofang tab-icon-lwb"></i>
+            <a class="lbw_tab-item" href="我的课程.html"><i class="iconfont icon-bofang lbw_tab-icon-lwb"></i>
                 <span>我的课程</span>
             </a>
-            <a class="tab-item" href="刷题.html"><i class="iconfont icon-bianji tab-icon-lwb"></i>
+            <a class="lbw_tab-item" href="刷题.html"><i class="iconfont icon-bianji lbw_tab-icon-lwb"></i>
                 <span>刷题</span>
             </a>
-            <a class="tab-item" href="模考.html"><i class="iconfont icon-duigoux tab-icon-lwb"></i>
+            <a class="lbw_tab-item" href="模考.html"><i class="iconfont icon-duigoux lbw_tab-icon-lwb"></i>
                 <span>模考</span>
             </a>
-            <a class="tab-item active" href="我的.html"><i class="iconfont icon-yonghu tab-icon-lwb"></i>
+            <a class="lbw_tab-item lbw_active" href="我的.html"><i class="iconfont icon-yonghu lbw_tab-icon-lwb"></i>
                 <span>我的</span>
             </a>
         </div>
     </div>
+    <!-- 页面动态数据 -->
+    <script src="../js/lbw_api.js"></script>
+    <script src="../js/lbw_addresses.js"></script>
 </body>
 </html>

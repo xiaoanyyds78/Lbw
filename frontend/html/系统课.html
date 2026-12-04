@@ -1,142 +1,147 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
+<!-- 姓名：柳博文 | 学号：24002120602 | 时间：2026-12-04 | 大模型：DeepSeek-V4.1-Flash -->
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>系统课</title>
     <link rel="stylesheet" href="../css/系统课.css">
+    <link rel="stylesheet" href="../css/lbw_mobile_frame.css">
     <link rel="stylesheet" href="../fonts/iconfont.css">
 </head>
-<body>
-    <div class="app-container">
+<body data-lbw-page="system">
+    <div class="lbw_app-container">
         <!-- 顶部导航栏 -->
-        <div class="nav-header">
-            <a class="back-btn" href="首页.html">‹</a>
-            <span class="nav-title">系统课</span>
-            <div class="nav-right">
-                <span class="search-icon">🔍</span>
+        <div class="lbw_nav-header">
+            <a class="lbw_back-btn" href="首页.html">‹</a>
+            <span class="lbw_nav-title">系统课</span>
+            <div class="lbw_nav-right">
+                <span class="lbw_search-icon">🔍</span>
             </div>
         </div>
 
         <!-- 二级功能导航 -->
-        <div class="sub-nav">
-            <a class="sub-item" href="免费课.html">免费课</a>
-            <a class="sub-item" href="AI刷题.html">AI刷题</a>
-            <a class="sub-item active" href="系统课.html">系统课</a>
-            <a class="sub-item" href="模考.html">模考</a>
-            <a class="sub-item" href="购书.html">购书</a>
+        <div class="lbw_sub-nav">
+            <a class="lbw_sub-item" href="免费课.html">免费课</a>
+            <a class="lbw_sub-item" href="AI刷题.html">AI刷题</a>
+            <a class="lbw_sub-item lbw_active" href="系统课.html">系统课</a>
+            <a class="lbw_sub-item" href="模考.html">模考</a>
+            <a class="lbw_sub-item" href="购书.html">购书</a>
         </div>
 
         <!-- 学习进度总览 -->
-        <div class="progress-overview">
-            <div class="progress-circle">
-                <div class="circle-inner">
-                    <span class="circle-num">45%</span>
+        <div class="lbw_progress-overview">
+            <div class="lbw_progress-circle">
+                <div class="lbw_circle-inner">
+                    <span class="lbw_circle-num" id="lbw_system_circle_num">45%</span>
                 </div>
             </div>
-            <div class="progress-info">
-                <h3 class="progress-title">28经综VIP协议班</h3>
-                <p class="progress-desc">已学45/100节 · 连续打卡23天</p>
-                <div class="progress-tags">
-                    <span class="p-tag">🔥 坚持中</span>
-                    <span class="p-tag">📚 基础阶段</span>
+            <div class="lbw_progress-info">
+                <h3 class="lbw_progress-title" id="lbw_system_course_title">28经综VIP协议班</h3>
+                <p class="lbw_progress-desc" id="lbw_system_progress_desc">已学45/100节 · 连续打卡23天</p>
+                <div class="lbw_progress-tags">
+                    <span class="lbw_p-tag">🔥 坚持中</span>
+                    <span class="lbw_p-tag">📚 基础阶段</span>
                 </div>
             </div>
         </div>
 
         <!-- 阶段标签栏 -->
-        <div class="stage-tabs">
-            <div class="stage-item active">基础阶段</div>
-            <div class="stage-item">强化阶段</div>
-            <div class="stage-item">冲刺阶段</div>
+        <div class="lbw_stage-tabs">
+            <div class="lbw_stage-item lbw_active">基础阶段</div>
+            <div class="lbw_stage-item">强化阶段</div>
+            <div class="lbw_stage-item">冲刺阶段</div>
         </div>
 
         <!-- 课程章节列表 -->
-        <div class="section-title">
-            <span class="title-dot"></span>
-            <span>逻辑写作 · 第1章 形式逻辑</span>
+        <div class="lbw_section-title">
+            <span class="lbw_title-dot"></span>
+            <span id="lbw_system_chapter_title">逻辑写作 · 第1章 形式逻辑</span>
         </div>
 
-        <div class="chapter-list">
-            <div class="chapter-item done">
-                <div class="ch-icon">✓</div>
-                <div class="ch-info">
-                    <div class="ch-name">1.1 直言命题及其推理</div>
-                    <div class="ch-meta">时长：45分钟 · 已学完</div>
+        <div class="lbw_chapter-list" id="lbw_system_chapter_list">
+            <div class="lbw_chapter-item lbw_done">
+                <div class="lbw_ch-icon">✓</div>
+                <div class="lbw_ch-info">
+                    <div class="lbw_ch-name">1.1 直言命题及其推理</div>
+                    <div class="lbw_ch-meta">时长：45分钟 · 已学完</div>
                 </div>
-                <div class="ch-status status-done">已完成</div>
+                <div class="lbw_ch-status lbw_status-done">已完成</div>
             </div>
 
-            <div class="chapter-item done">
-                <div class="ch-icon">✓</div>
-                <div class="ch-info">
-                    <div class="ch-name">1.2 三段论推理</div>
-                    <div class="ch-meta">时长：52分钟 · 已学完</div>
+            <div class="lbw_chapter-item lbw_done">
+                <div class="lbw_ch-icon">✓</div>
+                <div class="lbw_ch-info">
+                    <div class="lbw_ch-name">1.2 三段论推理</div>
+                    <div class="lbw_ch-meta">时长：52分钟 · 已学完</div>
                 </div>
-                <div class="ch-status status-done">已完成</div>
+                <div class="lbw_ch-status lbw_status-done">已完成</div>
             </div>
 
-            <div class="chapter-item current">
-                <div class="ch-icon">▶</div>
-                <div class="ch-info">
-                    <div class="ch-name">1.3 联言命题与选言命题</div>
-                    <div class="ch-meta">时长：48分钟 · 学到23分钟</div>
+            <div class="lbw_chapter-item lbw_current">
+                <div class="lbw_ch-icon">▶</div>
+                <div class="lbw_ch-info">
+                    <div class="lbw_ch-name">1.3 联言命题与选言命题</div>
+                    <div class="lbw_ch-meta">时长：48分钟 · 学到23分钟</div>
                 </div>
-                <div class="ch-status status-current">学习中</div>
+                <div class="lbw_ch-status lbw_status-current">学习中</div>
             </div>
 
-            <div class="chapter-item locked">
-                <div class="ch-icon">🔒</div>
-                <div class="ch-info">
-                    <div class="ch-name">1.4 假言命题及其推理</div>
-                    <div class="ch-meta">时长：55分钟 · 未解锁</div>
+            <div class="lbw_chapter-item lbw_locked">
+                <div class="lbw_ch-icon">🔒</div>
+                <div class="lbw_ch-info">
+                    <div class="lbw_ch-name">1.4 假言命题及其推理</div>
+                    <div class="lbw_ch-meta">时长：55分钟 · 未解锁</div>
                 </div>
-                <div class="ch-status status-locked">待解锁</div>
+                <div class="lbw_ch-status lbw_status-locked">待解锁</div>
             </div>
 
-            <div class="chapter-item locked">
-                <div class="ch-icon">🔒</div>
-                <div class="ch-info">
-                    <div class="ch-name">1.5 模态命题</div>
-                    <div class="ch-meta">时长：38分钟 · 未解锁</div>
+            <div class="lbw_chapter-item lbw_locked">
+                <div class="lbw_ch-icon">🔒</div>
+                <div class="lbw_ch-info">
+                    <div class="lbw_ch-name">1.5 模态命题</div>
+                    <div class="lbw_ch-meta">时长：38分钟 · 未解锁</div>
                 </div>
-                <div class="ch-status status-locked">待解锁</div>
+                <div class="lbw_ch-status lbw_status-locked">待解锁</div>
             </div>
         </div>
 
         <!-- 下一节预告 -->
-        <div class="section-title">
-            <span class="title-dot"></span>
+        <div class="lbw_section-title">
+            <span class="lbw_title-dot"></span>
             <span>数学 · 下一节预告</span>
         </div>
 
-        <a class="preview-card" href="系统课.html">
-            <div class="preview-cover">数学<br>第3讲</div>
-            <div class="preview-info">
-                <div class="preview-name">2.3 绝对值方程与不等式</div>
-                <div class="preview-meta">明天 19:30 直播 · 张老师</div>
+        <a class="lbw_preview-card" href="系统课.html">
+            <div class="lbw_preview-cover">数学<br>第3讲</div>
+            <div class="lbw_preview-info">
+                <div class="lbw_preview-name">2.3 绝对值方程与不等式</div>
+                <div class="lbw_preview-meta">明天 19:30 直播 · 张老师</div>
             </div>
-            <div class="preview-badge">直播</div>
+            <div class="lbw_preview-badge">直播</div>
         </a>
 
         <!-- 底部导航栏 -->
-        <div class="tab-bar">
-            <a class="tab-item" href="首页.html"><i class="iconfont icon-shouye tab-icon-lwb"></i>
+        <div class="lbw_tab-bar">
+            <a class="lbw_tab-item" href="首页.html"><i class="iconfont icon-shouye lbw_tab-icon-lwb"></i>
                 <span>首页</span>
             </a>
-            <a class="tab-item active" href="我的课程.html"><i class="iconfont icon-bofang tab-icon-lwb"></i>
+            <a class="lbw_tab-item lbw_active" href="我的课程.html"><i class="iconfont icon-bofang lbw_tab-icon-lwb"></i>
                 <span>我的课程</span>
             </a>
-            <a class="tab-item" href="刷题.html"><i class="iconfont icon-bianji tab-icon-lwb"></i>
+            <a class="lbw_tab-item" href="刷题.html"><i class="iconfont icon-bianji lbw_tab-icon-lwb"></i>
                 <span>刷题</span>
             </a>
-            <a class="tab-item" href="模考.html"><i class="iconfont icon-duigoux tab-icon-lwb"></i>
+            <a class="lbw_tab-item" href="模考.html"><i class="iconfont icon-duigoux lbw_tab-icon-lwb"></i>
                 <span>模考</span>
             </a>
-            <a class="tab-item" href="我的.html"><i class="iconfont icon-yonghu tab-icon-lwb"></i>
+            <a class="lbw_tab-item" href="我的.html"><i class="iconfont icon-yonghu lbw_tab-icon-lwb"></i>
                 <span>我的</span>
             </a>
         </div>
     </div>
+    <!-- 页面动态数据 -->
+    <script src="../js/lbw_api.js"></script>
+    <script src="../js/lbw_course.js"></script>
 </body>
 </html>

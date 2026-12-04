@@ -1,161 +1,166 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
+<!-- 姓名：柳博文 | 学号：24002120602 | 时间：2026-12-04 | 大模型：DeepSeek-V4.1-Flash -->
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>免费课</title>
     <link rel="stylesheet" href="../css/免费课.css">
+    <link rel="stylesheet" href="../css/lbw_mobile_frame.css">
     <link rel="stylesheet" href="../fonts/iconfont.css">
 </head>
-<body>
-    <div class="app-container">
+<body data-lbw-page="free">
+    <div class="lbw_app-container">
         <!-- 顶部导航栏 -->
-        <div class="nav-header">
-            <a class="back-btn" href="首页.html">‹</a>
-            <span class="nav-title">免费课</span>
-            <div class="nav-right">
-                <span class="search-icon">🔍</span>
+        <div class="lbw_nav-header">
+            <a class="lbw_back-btn" href="首页.html">‹</a>
+            <span class="lbw_nav-title">免费课</span>
+            <div class="lbw_nav-right">
+                <span class="lbw_search-icon">🔍</span>
             </div>
         </div>
 
         <!-- 二级功能导航 -->
-        <div class="sub-nav">
-            <a class="sub-item active" href="免费课.html">免费课</a>
-            <a class="sub-item" href="AI刷题.html">AI刷题</a>
-            <a class="sub-item" href="系统课.html">系统课</a>
-            <a class="sub-item" href="模考.html">模考</a>
-            <a class="sub-item" href="购书.html">购书</a>
+        <div class="lbw_sub-nav">
+            <a class="lbw_sub-item lbw_active" href="免费课.html">免费课</a>
+            <a class="lbw_sub-item" href="AI刷题.html">AI刷题</a>
+            <a class="lbw_sub-item" href="系统课.html">系统课</a>
+            <a class="lbw_sub-item" href="模考.html">模考</a>
+            <a class="lbw_sub-item" href="购书.html">购书</a>
         </div>
 
         <!-- 学科标签栏 -->
-        <div class="subject-tabs">
-            <div class="subject-item active">全部</div>
-            <div class="subject-item">逻辑</div>
-            <div class="subject-item">数学</div>
-            <div class="subject-item">写作</div>
-            <div class="subject-item">英语</div>
+        <div class="lbw_subject-tabs">
+            <div class="lbw_subject-item lbw_active">全部</div>
+            <div class="lbw_subject-item">逻辑</div>
+            <div class="lbw_subject-item">数学</div>
+            <div class="lbw_subject-item">写作</div>
+            <div class="lbw_subject-item">英语</div>
         </div>
 
         <!-- 限时免费Banner -->
-        <div class="banner-section">
-            <div class="banner-left">
-                <div class="banner-tag">限时免费</div>
-                <h2 class="banner-title">管综逻辑入门20讲</h2>
-                <p class="banner-desc">名师带你从零开始，轻松搞定形式逻辑</p>
-                <div class="banner-meta">
-                    <span class="teacher">👨‍🏫 吕老师</span>
-                    <span class="students">12.8万人在学</span>
+        <div class="lbw_banner-section">
+            <div class="lbw_banner-left">
+                <div class="lbw_banner-tag">限时免费</div>
+                <h2 class="lbw_banner-title">管综逻辑入门20讲</h2>
+                <p class="lbw_banner-desc">名师带你从零开始，轻松搞定形式逻辑</p>
+                <div class="lbw_banner-meta">
+                    <span class="lbw_teacher">👨‍🏫 吕老师</span>
+                    <span class="lbw_students">12.8万人在学</span>
                 </div>
             </div>
-            <div class="banner-cover">逻辑<br>入门</div>
+            <div class="lbw_banner-cover">逻辑<br>入门</div>
         </div>
 
         <!-- 课程列表 -->
-        <div class="section-title">
-            <span class="title-dot"></span>
+        <div class="lbw_section-title">
+            <span class="lbw_title-dot"></span>
             <span>热门免费好课</span>
         </div>
 
-        <div class="course-list">
-            <a class="course-card" href="系统课.html">
-                <div class="course-cover cover-1">
-                    <span class="free-tag">免费</span>
-                    <div class="cover-text">数学<br>基础30讲</div>
+        <div class="lbw_course-list" id="lbw_free_course_list">
+            <a class="lbw_course-card" href="系统课.html">
+                <div class="lbw_course-cover lbw_cover-1">
+                    <span class="lbw_free-tag">免费</span>
+                    <div class="lbw_cover-text">数学<br>基础30讲</div>
                 </div>
-                <div class="course-info">
-                    <div class="course-name">【免费】管综数学零基础入门班</div>
-                    <div class="course-meta">
-                        <span class="teacher">👩‍🏫 陈老师</span>
-                        <span class="count">8.6万人学过</span>
+                <div class="lbw_course-info">
+                    <div class="lbw_course-name">【免费】管综数学零基础入门班</div>
+                    <div class="lbw_course-meta">
+                        <span class="lbw_teacher">👩‍🏫 陈老师</span>
+                        <span class="lbw_count">8.6万人学过</span>
                     </div>
-                    <div class="course-progress">
-                        <div class="progress-bar">
-                            <div class="progress-inner" style="width: 35%;"></div>
+                    <div class="lbw_course-progress">
+                        <div class="lbw_progress-bar">
+                            <div class="lbw_progress-inner" style="width: 35%;"></div>
                         </div>
-                        <span class="progress-text">已更新35/100节</span>
+                        <span class="lbw_progress-text">已更新35/100节</span>
                     </div>
                 </div>
             </a>
 
-            <a class="course-card" href="系统课.html">
-                <div class="course-cover cover-2">
-                    <span class="free-tag">免费</span>
-                    <div class="cover-text">写作<br>高分攻略</div>
+            <a class="lbw_course-card" href="系统课.html">
+                <div class="lbw_course-cover lbw_cover-2">
+                    <span class="lbw_free-tag">免费</span>
+                    <div class="lbw_cover-text">写作<br>高分攻略</div>
                 </div>
-                <div class="course-info">
-                    <div class="course-name">【免费】写作论证有效性分析精讲</div>
-                    <div class="course-meta">
-                        <span class="teacher">👨‍🏫 王老师</span>
-                        <span class="count">5.2万人学过</span>
+                <div class="lbw_course-info">
+                    <div class="lbw_course-name">【免费】写作论证有效性分析精讲</div>
+                    <div class="lbw_course-meta">
+                        <span class="lbw_teacher">👨‍🏫 王老师</span>
+                        <span class="lbw_count">5.2万人学过</span>
                     </div>
-                    <div class="course-progress">
-                        <div class="progress-bar">
-                            <div class="progress-inner" style="width: 60%;"></div>
+                    <div class="lbw_course-progress">
+                        <div class="lbw_progress-bar">
+                            <div class="lbw_progress-inner" style="width: 60%;"></div>
                         </div>
-                        <span class="progress-text">已更新18/30节</span>
+                        <span class="lbw_progress-text">已更新18/30节</span>
                     </div>
                 </div>
             </a>
 
-            <a class="course-card" href="系统课.html">
-                <div class="course-cover cover-3">
-                    <span class="free-tag">免费</span>
-                    <div class="cover-text">英语<br>核心词汇</div>
+            <a class="lbw_course-card" href="系统课.html">
+                <div class="lbw_course-cover lbw_cover-3">
+                    <span class="lbw_free-tag">免费</span>
+                    <div class="lbw_cover-text">英语<br>核心词汇</div>
                 </div>
-                <div class="course-info">
-                    <div class="course-name">【免费】英语二核心词汇每日打卡</div>
-                    <div class="course-meta">
-                        <span class="teacher">👩‍🏫 刘老师</span>
-                        <span class="count">15.3万人学过</span>
+                <div class="lbw_course-info">
+                    <div class="lbw_course-name">【免费】英语二核心词汇每日打卡</div>
+                    <div class="lbw_course-meta">
+                        <span class="lbw_teacher">👩‍🏫 刘老师</span>
+                        <span class="lbw_count">15.3万人学过</span>
                     </div>
-                    <div class="course-progress">
-                        <div class="progress-bar">
-                            <div class="progress-inner" style="width: 100%;"></div>
+                    <div class="lbw_course-progress">
+                        <div class="lbw_progress-bar">
+                            <div class="lbw_progress-inner" style="width: 100%;"></div>
                         </div>
-                        <span class="progress-text">已完结 120节</span>
+                        <span class="lbw_progress-text">已完结 120节</span>
                     </div>
                 </div>
             </a>
 
-            <a class="course-card" href="系统课.html">
-                <div class="course-cover cover-4">
-                    <span class="free-tag">免费</span>
-                    <div class="cover-text">真题<br>解析</div>
+            <a class="lbw_course-card" href="系统课.html">
+                <div class="lbw_course-cover lbw_cover-4">
+                    <span class="lbw_free-tag">免费</span>
+                    <div class="lbw_cover-text">真题<br>解析</div>
                 </div>
-                <div class="course-info">
-                    <div class="course-name">【免费】近5年管综真题逐题精讲</div>
-                    <div class="course-meta">
-                        <span class="teacher">👨‍🏫 赵老师</span>
-                        <span class="count">6.7万人学过</span>
+                <div class="lbw_course-info">
+                    <div class="lbw_course-name">【免费】近5年管综真题逐题精讲</div>
+                    <div class="lbw_course-meta">
+                        <span class="lbw_teacher">👨‍🏫 赵老师</span>
+                        <span class="lbw_count">6.7万人学过</span>
                     </div>
-                    <div class="course-progress">
-                        <div class="progress-bar">
-                            <div class="progress-inner" style="width: 20%;"></div>
+                    <div class="lbw_course-progress">
+                        <div class="lbw_progress-bar">
+                            <div class="lbw_progress-inner" style="width: 20%;"></div>
                         </div>
-                        <span class="progress-text">已更新8/40节</span>
+                        <span class="lbw_progress-text">已更新8/40节</span>
                     </div>
                 </div>
             </a>
         </div>
 
         <!-- 底部导航栏 -->
-        <div class="tab-bar">
-            <a class="tab-item" href="首页.html"><i class="iconfont icon-shouye tab-icon-lwb"></i>
+        <div class="lbw_tab-bar">
+            <a class="lbw_tab-item" href="首页.html"><i class="iconfont icon-shouye lbw_tab-icon-lwb"></i>
                 <span>首页</span>
             </a>
-            <a class="tab-item" href="我的课程.html"><i class="iconfont icon-bofang tab-icon-lwb"></i>
+            <a class="lbw_tab-item" href="我的课程.html"><i class="iconfont icon-bofang lbw_tab-icon-lwb"></i>
                 <span>我的课程</span>
             </a>
-            <a class="tab-item" href="刷题.html"><i class="iconfont icon-bianji tab-icon-lwb"></i>
+            <a class="lbw_tab-item" href="刷题.html"><i class="iconfont icon-bianji lbw_tab-icon-lwb"></i>
                 <span>刷题</span>
             </a>
-            <a class="tab-item" href="模考.html"><i class="iconfont icon-duigoux tab-icon-lwb"></i>
+            <a class="lbw_tab-item" href="模考.html"><i class="iconfont icon-duigoux lbw_tab-icon-lwb"></i>
                 <span>模考</span>
             </a>
-            <a class="tab-item" href="我的.html"><i class="iconfont icon-yonghu tab-icon-lwb"></i>
+            <a class="lbw_tab-item" href="我的.html"><i class="iconfont icon-yonghu lbw_tab-icon-lwb"></i>
                 <span>我的</span>
             </a>
         </div>
     </div>
+    <!-- 页面动态数据 -->
+    <script src="../js/lbw_api.js"></script>
+    <script src="../js/lbw_course.js"></script>
 </body>
 </html>

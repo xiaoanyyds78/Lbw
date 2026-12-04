@@ -1,83 +1,93 @@
+/* 姓名：柳博文 | 学号：24002120602 | 时间：2026-12-04 | 大模型：DeepSeek-V4.1-Flash */
 * {
     margin: 0; padding: 0; box-sizing: border-box;
     font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
 }
 body { background-color: #f7f8f9; }
 
-.app-container {
+.lbw_app-container {
     width: 100%; max-width: 480px; margin: 0 auto;
     min-height: 100vh; background-color: #f7f8f9;
     position: relative; padding-bottom: 80px;
 }
 
-.nav-header {
+.lbw_nav-header {
     height: 50px;
     background: linear-gradient(90deg, #06b6d4, #22d3ee);
     display: flex; align-items: center; justify-content: space-between;
     padding: 0 16px; color: #fff;
 }
-.back-btn { font-size: 28px; color: #fff; text-decoration: none; line-height: 1; }
-.nav-title { font-size: 18px; font-weight: 500; }
-.nav-right { font-size: 14px; }
+.lbw_back-btn { font-size: 28px; color: #fff; text-decoration: none; line-height: 1; }
+.lbw_nav-title { font-size: 18px; font-weight: 500; }
+.lbw_nav-right { font-size: 14px; }
 
-.service-banner {
+.lbw_service-banner {
     margin: 12px;
     background: linear-gradient(135deg, #06b6d4, #3b82f6);
     border-radius: 16px; padding: 20px 16px;
     display: flex; align-items: center; gap: 14px; color: #fff;
 }
-.service-avatar {
+.lbw_service-avatar {
     width: 56px; height: 56px; border-radius: 50%;
     background-color: rgba(255,255,255,0.25);
     display: flex; align-items: center; justify-content: center;
     font-size: 28px;
 }
-.service-name { font-size: 17px; font-weight: 600; margin-bottom: 4px; }
-.service-status { font-size: 13px; opacity: 0.9; }
+.lbw_service-name { font-size: 17px; font-weight: 600; margin-bottom: 4px; }
+.lbw_service-status { font-size: 13px; opacity: 0.9; }
 
-.contact-grid {
+.lbw_contact-grid {
     display: grid; grid-template-columns: repeat(2, 1fr);
     gap: 10px; padding: 0 12px; margin-bottom: 8px;
 }
-.contact-card {
+.lbw_contact-card {
     background-color: #fff; border-radius: 12px; padding: 16px;
     text-align: center;
 }
-.contact-icon { font-size: 28px; margin-bottom: 8px; }
-.contact-name { font-size: 14px; color: #333; font-weight: 500; margin-bottom: 4px; }
-.contact-desc { font-size: 12px; color: #999; }
+.lbw_contact-icon { font-size: 28px; margin-bottom: 8px; }
+.lbw_contact-name { font-size: 14px; color: #333; font-weight: 500; margin-bottom: 4px; }
+.lbw_contact-desc { font-size: 12px; color: #999; }
 
-.section-title {
+.lbw_section-title {
     display: flex; align-items: center; gap: 10px;
     font-size: 16px; font-weight: 500; color: #333;
     padding: 16px 16px 12px;
 }
-.title-dot { width: 4px; height: 16px; background-color: #06b6d4; border-radius: 2px; }
+.lbw_title-dot { width: 4px; height: 16px; background-color: #06b6d4; border-radius: 2px; }
 
-.faq-list { padding: 0 12px; }
-.faq-item {
+.lbw_faq-list { padding: 0 12px; }
+.lbw_faq-item {
     background-color: #fff; border-radius: 12px; padding: 14px 16px;
-    margin-bottom: 8px; display: flex; justify-content: space-between; align-items: center;
+    margin-bottom: 8px; cursor: pointer;
 }
-.faq-q { font-size: 14px; color: #333; }
-.faq-arrow { font-size: 20px; color: #ccc; }
+.lbw_faq-head {
+    display: flex; justify-content: space-between; align-items: center;
+}
+.lbw_faq-q { font-size: 14px; color: #333; }
+.lbw_faq-arrow { font-size: 20px; color: #ccc; transition: transform 0.2s ease; }
+.lbw_faq-a {
+    display: none; margin-top: 10px; padding-top: 10px;
+    border-top: 1px dashed #eee; font-size: 13px; color: #666; line-height: 1.7;
+}
+.lbw_faq-item.lbw_open .lbw_faq-a { display: block; }
+.lbw_faq-item.lbw_open .lbw_faq-arrow { transform: rotate(90deg); color: #06b6d4; }
 
-.tab-bar {
+.lbw_tab-bar {
     position: fixed; bottom: 0; left: 50%; transform: translateX(-50%);
     width: 100%; max-width: 480px; height: 62px;
     background-color: #fff; display: flex; justify-content: space-around; align-items: center;
     border-top: 1px solid #eee; z-index: 10;
 }
-.tab-bar a { text-decoration: none; color: inherit; -webkit-tap-highlight-color: transparent; }
-.tab-item {
+.lbw_tab-bar a { text-decoration: none; color: inherit; -webkit-tap-highlight-color: transparent; }
+.lbw_tab-item {
     display: flex; flex-direction: column; align-items: center; gap: 2px;
     font-size: 12px; color: #999;
 }
-.tab-item.active { color: #06b6d4; }
-.tab-icon { font-size: 22px; }
+.lbw_tab-item.lbw_active { color: #06b6d4; }
+.lbw_tab-icon { font-size: 22px; }
 
 /* === iconfont 下导航图标（类名含姓名缩写lwb，SVG方式） === */
-.tab-icon-lwb {
+.lbw_tab-icon-lwb {
     font-size: 22px;
     line-height: 1;
     font-style: normal;

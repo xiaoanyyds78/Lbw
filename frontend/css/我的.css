@@ -1,3 +1,4 @@
+/* 姓名：柳博文 | 学号：24002120602 | 时间：2026-12-04 | 大模型：DeepSeek-V4.1-Flash */
 * {
     margin: 0;
     padding: 0;
@@ -9,7 +10,7 @@ body {
     background-color: #f5f6f7;
 }
 
-.app-container {
+.lbw_app-container {
     width: 100%;
     max-width: 480px;
     margin: 0 auto;
@@ -20,7 +21,7 @@ body {
 }
 
 /* 顶部状态栏 */
-.status-bar {
+.lbw_status-bar {
     height: 32px;
     display: flex;
     align-items: center;
@@ -31,14 +32,14 @@ body {
 }
 
 /* 用户信息头部 */
-.user-header {
+.lbw_user-header {
     padding: 10px 16px 24px;
     display: flex;
     align-items: center;
     position: relative;
 }
 
-.setting-icon {
+.lbw_setting-icon {
     position: absolute;
     top: 10px;
     right: 16px;
@@ -46,14 +47,14 @@ body {
     color: #555;
 }
 
-.user-info {
+.lbw_user-info {
     display: flex;
     align-items: center;
     gap: 14px;
     flex: 1;
 }
 
-.avatar {
+.lbw_avatar {
     width: 66px;
     height: 66px;
     border-radius: 50%;
@@ -65,13 +66,13 @@ body {
     color: #999;
 }
 
-.phone {
+.lbw_phone {
     font-size: 20px;
     color: #222;
     font-weight: 500;
 }
 
-.sign-btn {
+.lbw_sign-btn {
     background-color: #ffd34e;
     color: #333;
     border: none;
@@ -82,7 +83,7 @@ body {
 }
 
 /* 数据统计面板 */
-.data-panel {
+.lbw_data-panel {
     background-color: #fff;
     margin: 0 16px;
     border-radius: 16px;
@@ -92,26 +93,26 @@ body {
     box-shadow: 0 2px 8px rgba(0,0,0,0.04);
 }
 
-.data-item {
+.lbw_data-item {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 6px;
 }
 
-.data-num {
+.lbw_data-num {
     font-size: 22px;
     font-weight: 500;
     color: #222;
 }
 
-.data-label {
+.lbw_data-label {
     font-size: 14px;
     color: #666;
 }
 
 /* 模块卡片通用样式 */
-.section-card {
+.lbw_section-card {
     background-color: #fff;
     margin: 16px;
     border-radius: 16px;
@@ -119,7 +120,7 @@ body {
     box-shadow: 0 2px 8px rgba(0,0,0,0.04);
 }
 
-.section-title {
+.lbw_section-title {
     font-size: 20px;
     color: #222;
     font-weight: 500;
@@ -127,20 +128,20 @@ body {
 }
 
 /* 功能网格布局 */
-.func-grid {
+.lbw_func-grid {
     display: flex;
     justify-content: space-between;
 }
 
-.grid-3 .func-item {
+.lbw_grid-3 .lbw_func-item {
     flex: 1;
 }
 
-.grid-4 .func-item {
+.lbw_grid-4 .lbw_func-item {
     flex: 1;
 }
 
-.func-item {
+.lbw_func-item {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -149,7 +150,7 @@ body {
     color: #333;
 }
 
-.func-icon {
+.lbw_func-icon {
     width: 44px;
     height: 44px;
     display: flex;
@@ -160,12 +161,12 @@ body {
     position: relative;
 }
 
-.mt-20 {
+.lbw_mt-20 {
     margin-top: 20px;
 }
 
 /* 消息中心红点 - 父相子绝定位 */
-.msg-icon .red-dot {
+.lbw_msg-icon .lbw_red-dot {
     position: absolute;
     top: 0;
     right: 0;
@@ -176,7 +177,7 @@ body {
 }
 
 /* 底部导航栏 */
-.tab-bar {
+.lbw_tab-bar {
     position: fixed;
     bottom: 0;
     left: 50%;
@@ -192,7 +193,7 @@ body {
     z-index: 10;
 }
 
-.tab-item {
+.lbw_tab-item {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -201,11 +202,11 @@ body {
     color: #999999;
 }
 
-.tab-item.active {
+.lbw_tab-item.lbw_active {
     color: #ff8a3c;
 }
 
-.tab-icon {
+.lbw_tab-icon {
     font-size: 22px;
 }
 
@@ -215,18 +216,18 @@ a {
     color: inherit;
     -webkit-tap-highlight-color: transparent;
 }
-a.data-item,
-a.func-item,
-a.tab-item {
+a.lbw_data-item,
+a.lbw_func-item,
+a.lbw_tab-item {
     box-sizing: border-box;
 }
-a.sign-btn {
+a.lbw_sign-btn {
     display: inline-block;
     cursor: pointer;
 }
 
 /* === iconfont 下导航图标（类名含姓名缩写lwb，SVG方式） === */
-.tab-icon-lwb {
+.lbw_tab-icon-lwb {
     font-size: 22px;
     line-height: 1;
     font-style: normal;

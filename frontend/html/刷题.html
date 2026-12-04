@@ -1,128 +1,133 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
+<!-- 姓名：柳博文 | 学号：24002120602 | 时间：2026-12-04 | 大模型：DeepSeek-V4.1-Flash -->
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>刷题</title>
     <link rel="stylesheet" href="../css/刷题.css">
+    <link rel="stylesheet" href="../css/lbw_mobile_frame.css">
     <link rel="stylesheet" href="../fonts/iconfont.css">
 </head>
-<body>
-    <div class="app-container">
+<body data-lbw-page="practice">
+    <div class="lbw_app-container">
         <!-- 顶部导航栏 -->
-        <div class="nav-header">
-            <div class="nav-left">管综-MPAcc类 ></div>
-            <div class="nav-right">练习记录</div>
+        <div class="lbw_nav-header">
+            <div class="lbw_nav-left">管综-MPAcc类 ></div>
+            <div class="lbw_nav-right">练习记录</div>
         </div>
 
         <!-- 学科标签栏 -->
-        <div class="subject-tabs">
-            <div class="subject-item active">逻辑</div>
-            <div class="subject-item">数学</div>
-            <div class="subject-item">写作</div>
-            <div class="subject-item">英语</div>
+        <div class="lbw_subject-tabs">
+            <div class="lbw_subject-item lbw_active">逻辑</div>
+            <div class="lbw_subject-item">数学</div>
+            <div class="lbw_subject-item">写作</div>
+            <div class="lbw_subject-item">英语</div>
         </div>
 
         <!-- 功能图标区 -->
-        <div class="func-icons">
-            <a class="func-item" href="刷题.html">
-                <div class="func-icon icon-purple">🧩</div>
+        <div class="lbw_func-icons">
+            <a class="lbw_func-item" href="刷题.html">
+                <div class="lbw_func-icon lbw_icon-purple">🧩</div>
                 <span>AI刷题</span>
             </a>
-            <a class="func-item" href="刷题.html">
-                <div class="func-icon icon-green">AI</div>
+            <a class="lbw_func-item" href="刷题.html">
+                <div class="lbw_func-icon lbw_icon-green">AI</div>
                 <span>AI组卷</span>
             </a>
-            <a class="func-item" href="刷题.html">
-                <div class="func-icon icon-blue">📂</div>
+            <a class="lbw_func-item" href="刷题.html">
+                <div class="lbw_func-icon lbw_icon-blue">📂</div>
                 <span>真题套卷</span>
             </a>
-            <a class="func-item" href="刷题.html">
-                <div class="func-icon icon-orange">📒</div>
+            <a class="lbw_func-item" href="刷题.html">
+                <div class="lbw_func-icon lbw_icon-orange">📒</div>
                 <span>错题集</span>
             </a>
-            <a class="func-item" href="刷题.html">
-                <div class="func-icon icon-yellow">📑</div>
+            <a class="lbw_func-item" href="刷题.html">
+                <div class="lbw_func-icon lbw_icon-yellow">📑</div>
                 <span>收藏夹</span>
             </a>
         </div>
 
         <!-- 数据卡片区 -->
-        <div class="data-cards">
-            <div class="data-card">
-                <div class="card-icon green">A</div>
-                <div class="card-info">
-                    <div class="card-num">0题</div>
-                    <div class="card-label">今日做题</div>
+        <div class="lbw_data-cards">
+            <div class="lbw_data-card">
+                <div class="lbw_card-icon lbw_green">A</div>
+                <div class="lbw_card-info">
+                    <div class="lbw_card-num" id="lbw_practice_today_num">0题</div>
+                    <div class="lbw_card-label">今日做题</div>
                 </div>
             </div>
-            <div class="data-card">
-                <div class="card-icon blue">✓</div>
-                <div class="card-info">
-                    <div class="card-num">0.00%</div>
-                    <div class="card-label">正确率</div>
+            <div class="lbw_data-card">
+                <div class="lbw_card-icon lbw_blue">✓</div>
+                <div class="lbw_card-info">
+                    <div class="lbw_card-num" id="lbw_practice_accuracy_num">0.00%</div>
+                    <div class="lbw_card-label">正确率</div>
                 </div>
             </div>
         </div>
 
         <!-- 刷题模式标签 -->
-        <div class="stage-tabs">
-            <div class="stage-item active">分阶刷题</div>
-            <div class="stage-item">专项刷题</div>
+        <div class="lbw_stage-tabs">
+            <div class="lbw_stage-item lbw_active">分阶刷题</div>
+            <div class="lbw_stage-item">专项刷题</div>
         </div>
 
         <!-- 题目列表 -->
-        <div class="question-list">
-            <a class="list-item" href="刷题.html">
-                <div class="item-left">
-                    <div class="item-icon">—</div>
-                    <div class="item-content">
-                        <div class="item-title">刷易错题</div>
-                        <div class="item-progress">0/225</div>
+        <div class="lbw_question-list" id="lbw_practice_module_list">
+            <a class="lbw_list-item" href="刷题.html">
+                <div class="lbw_item-left">
+                    <div class="lbw_item-icon">—</div>
+                    <div class="lbw_item-content">
+                        <div class="lbw_item-title">刷易错题</div>
+                        <div class="lbw_item-progress">0/225</div>
                     </div>
                 </div>
-                <div class="item-arrow">></div>
+                <div class="lbw_item-arrow">></div>
             </a>
-            <a class="list-item" href="刷题.html">
-                <div class="item-left">
-                    <div class="item-icon">—</div>
-                    <div class="item-content">
-                        <div class="item-title">刷难题</div>
-                        <div class="item-progress">0/423</div>
+            <a class="lbw_list-item" href="刷题.html">
+                <div class="lbw_item-left">
+                    <div class="lbw_item-icon">—</div>
+                    <div class="lbw_item-content">
+                        <div class="lbw_item-title">刷难题</div>
+                        <div class="lbw_item-progress">0/423</div>
                     </div>
                 </div>
-                <div class="item-arrow">></div>
+                <div class="lbw_item-arrow">></div>
             </a>
-            <a class="list-item" href="刷题.html">
-                <div class="item-left">
-                    <div class="item-icon">—</div>
-                    <div class="item-content">
-                        <div class="item-title">刷基础</div>
-                        <div class="item-progress">0/124</div>
+            <a class="lbw_list-item" href="刷题.html">
+                <div class="lbw_item-left">
+                    <div class="lbw_item-icon">—</div>
+                    <div class="lbw_item-content">
+                        <div class="lbw_item-title">刷基础</div>
+                        <div class="lbw_item-progress">0/124</div>
                     </div>
                 </div>
-                <div class="item-arrow">></div>
+                <div class="lbw_item-arrow">></div>
             </a>
         </div>
 
         <!-- 底部导航栏 -->
-        <div class="tab-bar">
-            <a class="tab-item" href="首页.html"><i class="iconfont icon-shouye tab-icon-lwb"></i>
+        <div class="lbw_tab-bar">
+            <a class="lbw_tab-item" href="首页.html"><i class="iconfont icon-shouye lbw_tab-icon-lwb"></i>
                 <span>首页</span>
             </a>
-            <a class="tab-item" href="我的课程.html"><i class="iconfont icon-bofang tab-icon-lwb"></i>
+            <a class="lbw_tab-item" href="我的课程.html"><i class="iconfont icon-bofang lbw_tab-icon-lwb"></i>
                 <span>我的课程</span>
             </a>
-            <a class="tab-item active" href="刷题.html"><i class="iconfont icon-bianji tab-icon-lwb"></i>
+            <a class="lbw_tab-item lbw_active" href="刷题.html"><i class="iconfont icon-bianji lbw_tab-icon-lwb"></i>
                 <span>刷题</span>
             </a>
-            <a class="tab-item" href="模考.html"><i class="iconfont icon-duigoux tab-icon-lwb"></i>
+            <a class="lbw_tab-item" href="模考.html"><i class="iconfont icon-duigoux lbw_tab-icon-lwb"></i>
                 <span>模考</span>
             </a>
-            <a class="tab-item" href="我的.html"><i class="iconfont icon-yonghu tab-icon-lwb"></i>
+            <a class="lbw_tab-item" href="我的.html"><i class="iconfont icon-yonghu lbw_tab-icon-lwb"></i>
                 <span>我的</span>
             </a>
         </div>
     </div>
+    <!-- 页面动态数据 -->
+    <script src="../js/lbw_api.js"></script>
+    <script src="../js/lbw_practice.js"></script>
 </body>
 </html>

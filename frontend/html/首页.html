@@ -1,151 +1,144 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
+<!-- 姓名：柳博文 | 学号：24002120602 | 时间：2026-12-04 | 大模型：DeepSeek-V4.1-Flash -->
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>考研管综APP首页</title>
     <link rel="stylesheet" href="../css/首页.css">
+    <link rel="stylesheet" href="../css/lbw_mobile_frame.css">
     <link rel="stylesheet" href="../fonts/iconfont.css">
 </head>
-<body>
-    <div class="app-container">
+<body data-lbw-page="home">
+    <div class="lbw_app-container">
         <!-- 顶部导航栏 -->
-        <div class="nav-header">
-            <div class="nav-left">
+        <div class="lbw_nav-header">
+            <div class="lbw_nav-left">
                 <span>管综-MPAcc类</span>
                 <span>▼</span>
             </div>
-            <div class="nav-center">距离考研62天</div>
-            <div class="nav-right">
-                <div class="nav-icon">🔍</div>
-                <div class="nav-icon">📅</div>
-                <div class="nav-icon">
+            <div class="lbw_nav-center">距离考研62天</div>
+            <div class="lbw_nav-right">
+                <div class="lbw_nav-icon">🔍</div>
+                <div class="lbw_nav-icon">📅</div>
+                <div class="lbw_nav-icon">
                     🔔
-                    <span class="msg-badge">7</span>
+                    <span class="lbw_msg-badge" id="lbw_home_badge">7</span>
                 </div>
             </div>
         </div>
 
         <!-- Banner区域 -->
-        <div class="banner-section">
-            <div class="banner-tabs">
+        <div class="lbw_banner-section">
+            <div class="lbw_banner-tabs">
                 <span>压箱底上新发布会</span>
                 <span>"压箱底"系列</span>
                 <span>"压箱底"</span>
             </div>
-            <div class="banner-content">
-                <div class="banner-title-main">管英『压箱底』系列</div>
-                <div class="banner-title-sub">
+            <div class="lbw_banner-content">
+                <div class="lbw_banner-title-main">管英『压箱底』系列</div>
+                <div class="lbw_banner-title-sub">
                     写作9大篇18题
-                    <span class="banner-tag">技巧·密押</span>
+                    <span class="lbw_banner-tag">技巧·密押</span>
                 </div>
-                <div class="banner-red-text">新课重磅发布</div>
-                <div class="banner-desc">方法巧！内容精！提分快！直播解锁高效逆袭计划！</div>
-                <div class="banner-cat">🐱‍👓</div>
+                <div class="lbw_banner-red-text">新课重磅发布</div>
+                <div class="lbw_banner-desc">方法巧！内容精！提分快！直播解锁高效逆袭计划！</div>
+                <div class="lbw_banner-cat">🐱‍👓</div>
             </div>
         </div>
 
         <!-- 功能导航区 -->
-        <div class="func-nav">
-            <a class="func-item" href="免费课.html">
-                <div class="func-icon icon-free">💬</div>
+        <div class="lbw_func-nav">
+            <a class="lbw_func-item" href="免费课.html">
+                <div class="lbw_func-icon lbw_icon-free">💬</div>
                 <span>免费课</span>
             </a>
-            <a class="func-item" href="AI刷题.html">
-                <div class="func-icon icon-ai">📝</div>
+            <a class="lbw_func-item" href="AI刷题.html">
+                <div class="lbw_func-icon lbw_icon-ai">📝</div>
                 <span>AI刷题</span>
             </a>
-            <a class="func-item" href="系统课.html">
-                <div class="func-icon icon-system">🏠</div>
+            <a class="lbw_func-item" href="系统课.html">
+                <div class="lbw_func-icon lbw_icon-system">🏠</div>
                 <span>系统课</span>
             </a>
-            <a class="func-item" href="模考.html">
-                <div class="func-icon icon-mock">💛</div>
+            <a class="lbw_func-item" href="模考.html">
+                <div class="lbw_func-icon lbw_icon-mock">💛</div>
                 <span>模考</span>
             </a>
-            <a class="func-item" href="购书.html">
-                <div class="func-icon icon-book">📦</div>
+            <a class="lbw_func-item" href="购书.html">
+                <div class="lbw_func-icon lbw_icon-book">📦</div>
                 <span>购书</span>
             </a>
         </div>
 
         <!-- 课程推荐区 -->
-        <div class="course-section">
-            <div class="section-title">
-                <span class="title-dot"></span>
+        <div class="lbw_course-section">
+            <div class="lbw_section-title">
+                <span class="lbw_title-dot"></span>
                 <span>压箱底上新发布会 | 带你考前高效逆袭！</span>
             </div>
-            <a class="course-card" href="我的课程.html">
-                <div class="course-cover">
-                    <div class="cover-title">管英「压箱底」系列<br>写作9大篇18题</div>
-                    <div class="cover-sub">技巧·密押</div>
-                </div>
-                <div class="course-info">
-                    <div class="course-name">管综+英语 |【压箱底】系列课怎么带你高效…</div>
-                    <div class="course-meta">
-                        <span class="course-count">2809人报名</span>
-                        <span class="course-status">已报名</span>
-                    </div>
-                </div>
-            </a>
+            <div id="lbw_home_course_list"></div>
         </div>
 
         <!-- 图书课程服务区 -->
-        <div class="book-service">
-            <div class="section-title">
-                <span class="title-dot"></span>
+        <div class="lbw_book-service">
+            <div class="lbw_section-title">
+                <span class="lbw_title-dot"></span>
                 <span>图书课程服务 | 管综备考第一步</span>
             </div>
-            <div class="service-btn">
+            <div class="lbw_service-btn">
                 喵~<br>
                 <small>客服/答疑</small>
             </div>
-            <div class="service-grid">
-                <a class="service-card card-1" href="我的课程.html">
-                    <div class="card-title">联考教材</div>
-                    <div class="card-num">7</div>
+            <div class="lbw_service-grid" id="lbw_home_card_list">
+                <a class="lbw_service-card lbw_card-1" href="我的课程.html">
+                    <div class="lbw_card-title">联考教材</div>
+                    <div class="lbw_card-num">7</div>
                 </a>
-                <a class="service-card card-2" href="刷题.html">
-                    <div class="card-title">系统刷题</div>
-                    <div class="card-num">800</div>
+                <a class="lbw_service-card lbw_card-2" href="刷题.html">
+                    <div class="lbw_card-title">系统刷题</div>
+                    <div class="lbw_card-num">800</div>
                 </a>
-                <a class="service-card card-3" href="刷题.html">
-                    <div class="card-title">数逻高分</div>
-                    <div class="card-num">400</div>
+                <a class="lbw_service-card lbw_card-3" href="刷题.html">
+                    <div class="lbw_card-title">数逻高分</div>
+                    <div class="lbw_card-num">400</div>
                 </a>
-                <a class="service-card card-4" href="刷题.html">
-                    <div class="card-title">写作高分</div>
-                    <div class="card-num">—</div>
+                <a class="lbw_service-card lbw_card-4" href="刷题.html">
+                    <div class="lbw_card-title">写作高分</div>
+                    <div class="lbw_card-num">—</div>
                 </a>
-                <a class="service-card card-5" href="模考.html">
-                    <div class="card-title">冲刺模考</div>
-                    <div class="card-num">—</div>
+                <a class="lbw_service-card lbw_card-5" href="模考.html">
+                    <div class="lbw_card-title">冲刺模考</div>
+                    <div class="lbw_card-num">—</div>
                 </a>
-                <a class="service-card card-6" href="模考.html">
-                    <div class="card-title">考前押题</div>
-                    <div class="card-num">—</div>
+                <a class="lbw_service-card lbw_card-6" href="模考.html">
+                    <div class="lbw_card-title">考前押题</div>
+                    <div class="lbw_card-num">—</div>
                 </a>
             </div>
         </div>
 
         <!-- 底部导航栏 -->
-        <div class="tab-bar">
-            <a class="tab-item active" href="首页.html"><i class="iconfont icon-shouye tab-icon-lwb"></i>
+        <div class="lbw_tab-bar">
+            <a class="lbw_tab-item lbw_active" href="首页.html"><i class="iconfont icon-shouye lbw_tab-icon-lwb"></i>
                 <span>首页</span>
             </a>
-            <a class="tab-item" href="我的课程.html"><i class="iconfont icon-bofang tab-icon-lwb"></i>
+            <a class="lbw_tab-item" href="我的课程.html"><i class="iconfont icon-bofang lbw_tab-icon-lwb"></i>
                 <span>我的课程</span>
             </a>
-            <a class="tab-item" href="刷题.html"><i class="iconfont icon-bianji tab-icon-lwb"></i>
+            <a class="lbw_tab-item" href="刷题.html"><i class="iconfont icon-bianji lbw_tab-icon-lwb"></i>
                 <span>刷题</span>
             </a>
-            <a class="tab-item" href="模考.html"><i class="iconfont icon-duigoux tab-icon-lwb"></i>
+            <a class="lbw_tab-item" href="模考.html"><i class="iconfont icon-duigoux lbw_tab-icon-lwb"></i>
                 <span>模考</span>
             </a>
-            <a class="tab-item" href="我的.html"><i class="iconfont icon-yonghu tab-icon-lwb"></i>
+            <a class="lbw_tab-item" href="我的.html"><i class="iconfont icon-yonghu lbw_tab-icon-lwb"></i>
                 <span>我的</span>
             </a>
         </div>
     </div>
+    <!-- 页面动态数据 -->
+    <script src="../js/lbw_api.js"></script>
+    <script src="../js/lbw_home.js"></script>
 </body>
 </html>

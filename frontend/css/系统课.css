@@ -1,3 +1,4 @@
+/* 姓名：柳博文 | 学号：24002120602 | 时间：2026-12-04 | 大模型：DeepSeek-V4.1-Flash */
 * {
     margin: 0;
     padding: 0;
@@ -9,7 +10,7 @@ body {
     background-color: #f7f8f9;
 }
 
-.app-container {
+.lbw_app-container {
     width: 100%;
     max-width: 480px;
     margin: 0 auto;
@@ -20,7 +21,7 @@ body {
 }
 
 /* 顶部导航栏 */
-.nav-header {
+.lbw_nav-header {
     height: 50px;
     background: linear-gradient(90deg, #3b82f6, #60a5fa);
     display: flex;
@@ -30,24 +31,24 @@ body {
     color: #ffffff;
 }
 
-.back-btn {
+.lbw_back-btn {
     font-size: 28px;
     color: #ffffff;
     text-decoration: none;
     line-height: 1;
 }
 
-.nav-title {
+.lbw_nav-title {
     font-size: 18px;
     font-weight: 500;
 }
 
-.search-icon {
+.lbw_search-icon {
     font-size: 20px;
 }
 
 /* 学习进度总览 - 父相子绝 */
-.progress-overview {
+.lbw_progress-overview {
     margin: 12px;
     background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
     border-radius: 16px;
@@ -60,7 +61,7 @@ body {
     overflow: hidden;
 }
 
-.progress-circle {
+.lbw_progress-circle {
     width: 70px;
     height: 70px;
     border-radius: 50%;
@@ -71,7 +72,7 @@ body {
     flex-shrink: 0;
 }
 
-.circle-inner {
+.lbw_circle-inner {
     width: 56px;
     height: 56px;
     border-radius: 50%;
@@ -81,34 +82,34 @@ body {
     justify-content: center;
 }
 
-.circle-num {
+.lbw_circle-num {
     font-size: 16px;
     font-weight: 700;
     color: #ffffff;
 }
 
-.progress-info {
+.lbw_progress-info {
     flex: 1;
 }
 
-.progress-title {
+.lbw_progress-title {
     font-size: 17px;
     font-weight: 600;
     margin-bottom: 6px;
 }
 
-.progress-desc {
+.lbw_progress-desc {
     font-size: 13px;
     opacity: 0.9;
     margin-bottom: 10px;
 }
 
-.progress-tags {
+.lbw_progress-tags {
     display: flex;
     gap: 8px;
 }
 
-.p-tag {
+.lbw_p-tag {
     background-color: rgba(255,255,255,0.2);
     padding: 3px 10px;
     border-radius: 10px;
@@ -116,7 +117,7 @@ body {
 }
 
 /* 阶段标签栏 */
-.stage-tabs {
+.lbw_stage-tabs {
     display: flex;
     background-color: #ffffff;
     margin: 0 12px;
@@ -125,7 +126,7 @@ body {
     margin-bottom: 16px;
 }
 
-.stage-item {
+.lbw_stage-item {
     flex: 1;
     text-align: center;
     padding: 10px 0;
@@ -134,14 +135,14 @@ body {
     border-radius: 10px;
 }
 
-.stage-item.active {
+.lbw_stage-item.lbw_active {
     background-color: #3b82f6;
     color: #ffffff;
     font-weight: 500;
 }
 
 /* 板块标题 */
-.section-title {
+.lbw_section-title {
     display: flex;
     align-items: center;
     gap: 10px;
@@ -151,7 +152,7 @@ body {
     padding: 8px 16px 12px;
 }
 
-.title-dot {
+.lbw_title-dot {
     width: 4px;
     height: 16px;
     background-color: #3b82f6;
@@ -159,12 +160,12 @@ body {
 }
 
 /* 章节列表 */
-.chapter-list {
+.lbw_chapter-list {
     padding: 0 12px;
     margin-bottom: 20px;
 }
 
-.chapter-item {
+.lbw_chapter-item {
     background-color: #ffffff;
     border-radius: 12px;
     padding: 14px;
@@ -174,7 +175,7 @@ body {
     gap: 12px;
 }
 
-.ch-icon {
+.lbw_ch-icon {
     width: 36px;
     height: 36px;
     border-radius: 50%;
@@ -185,65 +186,65 @@ body {
     flex-shrink: 0;
 }
 
-.chapter-item.done .ch-icon {
+.lbw_chapter-item.lbw_done .lbw_ch-icon {
     background-color: #dcfce7;
     color: #16a34a;
 }
 
-.chapter-item.current .ch-icon {
+.lbw_chapter-item.lbw_current .lbw_ch-icon {
     background-color: #dbeafe;
     color: #3b82f6;
 }
 
-.chapter-item.locked .ch-icon {
+.lbw_chapter-item.lbw_locked .lbw_ch-icon {
     background-color: #f3f4f6;
     color: #9ca3af;
 }
 
-.ch-info {
+.lbw_ch-info {
     flex: 1;
 }
 
-.ch-name {
+.lbw_ch-name {
     font-size: 15px;
     color: #333333;
     margin-bottom: 4px;
 }
 
-.chapter-item.locked .ch-name {
+.lbw_chapter-item.lbw_locked .lbw_ch-name {
     color: #9ca3af;
 }
 
-.ch-meta {
+.lbw_ch-meta {
     font-size: 12px;
     color: #999999;
 }
 
-.ch-status {
+.lbw_ch-status {
     font-size: 12px;
     padding: 4px 10px;
     border-radius: 10px;
     flex-shrink: 0;
 }
 
-.status-done {
+.lbw_status-done {
     background-color: #dcfce7;
     color: #16a34a;
 }
 
-.status-current {
+.lbw_status-current {
     background-color: #dbeafe;
     color: #3b82f6;
     font-weight: 500;
 }
 
-.status-locked {
+.lbw_status-locked {
     background-color: #f3f4f6;
     color: #9ca3af;
 }
 
 /* 下一节预告 - 父相子绝 */
-.preview-card {
+.lbw_preview-card {
     margin: 0 12px;
     background-color: #ffffff;
     border-radius: 12px;
@@ -257,7 +258,7 @@ body {
     position: relative;
 }
 
-.preview-cover {
+.lbw_preview-cover {
     width: 70px;
     height: 60px;
     background: linear-gradient(135deg, #fbbf24, #f59e0b);
@@ -273,22 +274,22 @@ body {
     flex-shrink: 0;
 }
 
-.preview-info {
+.lbw_preview-info {
     flex: 1;
 }
 
-.preview-name {
+.lbw_preview-name {
     font-size: 15px;
     color: #333333;
     margin-bottom: 6px;
 }
 
-.preview-meta {
+.lbw_preview-meta {
     font-size: 12px;
     color: #999999;
 }
 
-.preview-badge {
+.lbw_preview-badge {
     position: absolute;
     top: 0;
     right: 0;
@@ -300,7 +301,7 @@ body {
 }
 
 /* 底部导航栏 */
-.tab-bar {
+.lbw_tab-bar {
     position: fixed;
     bottom: 0;
     left: 50%;
@@ -316,13 +317,13 @@ body {
     z-index: 10;
 }
 
-.tab-bar a {
+.lbw_tab-bar a {
     text-decoration: none;
     color: inherit;
     -webkit-tap-highlight-color: transparent;
 }
 
-.tab-item {
+.lbw_tab-item {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -331,16 +332,16 @@ body {
     color: #999999;
 }
 
-.tab-item.active {
+.lbw_tab-item.lbw_active {
     color: #3b82f6;
 }
 
-.tab-icon {
+.lbw_tab-icon {
     font-size: 22px;
 }
 
 /* 二级功能导航 */
-.sub-nav {
+.lbw_sub-nav {
     display: flex;
     background-color: #ffffff;
     padding: 0 8px;
@@ -348,7 +349,7 @@ body {
     border-bottom: 1px solid #f0f0f0;
 }
 
-.sub-item {
+.lbw_sub-item {
     padding: 12px 14px;
     font-size: 14px;
     color: #666666;
@@ -358,12 +359,12 @@ body {
     -webkit-tap-highlight-color: transparent;
 }
 
-.sub-item.active {
+.lbw_sub-item.lbw_active {
     color: #3b82f6;
     font-weight: 500;
 }
 
-.sub-item.active::after {
+.lbw_sub-item.lbw_active::after {
     content: "";
     position: absolute;
     bottom: 0;
@@ -376,7 +377,7 @@ body {
 }
 
 /* === iconfont 下导航图标（类名含姓名缩写lwb，SVG方式） === */
-.tab-icon-lwb {
+.lbw_tab-icon-lwb {
     font-size: 22px;
     line-height: 1;
     font-style: normal;

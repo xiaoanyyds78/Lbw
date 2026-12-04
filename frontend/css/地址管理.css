@@ -1,79 +1,128 @@
+/* 姓名：柳博文 | 学号：24002120602 | 时间：2026-12-04 | 大模型：DeepSeek-V4.1-Flash */
 * {
     margin: 0; padding: 0; box-sizing: border-box;
     font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
 }
 body { background-color: #f7f8f9; }
 
-.app-container {
+.lbw_app-container {
     width: 100%; max-width: 480px; margin: 0 auto;
     min-height: 100vh; background-color: #f7f8f9;
     position: relative; padding-bottom: 140px;
 }
 
-.nav-header {
+.lbw_nav-header {
     height: 50px;
     background: linear-gradient(90deg, #22c55e, #4ade80);
     display: flex; align-items: center; justify-content: space-between;
     padding: 0 16px; color: #fff;
 }
-.back-btn { font-size: 28px; color: #fff; text-decoration: none; line-height: 1; }
-.nav-title { font-size: 18px; font-weight: 500; }
-.nav-right { font-size: 14px; }
+.lbw_back-btn { font-size: 28px; color: #fff; text-decoration: none; line-height: 1; }
+.lbw_nav-title { font-size: 18px; font-weight: 500; }
+.lbw_nav-right { font-size: 14px; }
 
-.addr-list { padding: 12px; }
+.lbw_addr-list { padding: 12px; }
 
-.addr-card {
+.lbw_addr-card {
     background-color: #fff; border-radius: 12px; padding: 16px;
     margin-bottom: 10px;
 }
 
-.addr-row {
+.lbw_addr-row {
     display: flex; align-items: center; gap: 12px; margin-bottom: 8px;
 }
-.addr-name { font-size: 16px; font-weight: 600; color: #333; }
-.addr-phone { font-size: 14px; color: #666; }
-.default-tag {
+.lbw_addr-name { font-size: 16px; font-weight: 600; color: #333; }
+.lbw_addr-phone { font-size: 14px; color: #666; }
+.lbw_default-tag {
     background-color: #22c55e; color: #fff;
     font-size: 11px; padding: 2px 8px; border-radius: 8px;
 }
 
-.addr-detail {
+.lbw_addr-detail {
     font-size: 14px; color: #666; line-height: 1.5; margin-bottom: 12px;
 }
 
-.addr-ops {
+.lbw_addr-ops {
     display: flex; gap: 20px; padding-top: 10px;
     border-top: 1px solid #f5f5f5;
 }
-.op-btn { font-size: 13px; color: #999; }
+.lbw_op-btn { font-size: 13px; color: #999; }
 
-.add-btn-wrap {
+.lbw_add-btn-wrap {
     position: fixed; bottom: 80px; left: 50%; transform: translateX(-50%);
     width: 100%; max-width: 480px; padding: 0 16px;
 }
-.add-btn {
+.lbw_add-btn {
     width: 100%; height: 46px;
     background: linear-gradient(90deg, #22c55e, #4ade80);
     color: #fff; border: none; border-radius: 23px;
     font-size: 16px; font-weight: 500;
+    cursor: pointer;
 }
 
-.tab-bar {
+/* 编辑 / 删除 / 设为默认 可点击 */
+.lbw_op-btn { cursor: pointer; }
+.lbw_op-btn:active { opacity: 0.6; }
+.lbw_op-btn.lbw_op-danger { color: #ef4444; }
+.lbw_op-btn.lbw_op-default { color: #22c55e; }
+
+/* 新增 / 编辑地址弹层 */
+.lbw_addr-modal {
+    position: fixed; inset: 0; z-index: 60; display: none;
+}
+.lbw_addr-modal.lbw_show { display: block; }
+.lbw_addr-mask {
+    position: absolute; inset: 0; background-color: rgba(0, 0, 0, 0.45);
+}
+.lbw_addr-panel {
+    position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+    width: calc(100% - 48px); max-width: 335px;
+    background-color: #fff; border-radius: 16px; padding: 20px 18px;
+}
+.lbw_addr-panel-title {
+    font-size: 17px; font-weight: 600; color: #333; text-align: center; margin-bottom: 16px;
+}
+.lbw_addr-field {
+    display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px;
+}
+.lbw_addr-field-label {
+    width: 62px; flex-shrink: 0; font-size: 14px; color: #666; line-height: 40px;
+}
+.lbw_addr-input {
+    flex: 1; height: 40px; padding: 0 12px; font-size: 14px; color: #333;
+    border: 1px solid #e5e7eb; border-radius: 8px; outline: none; background-color: #f9fafb;
+}
+.lbw_addr-input:focus { border-color: #22c55e; background-color: #fff; }
+textarea.lbw_addr-input { height: 72px; padding: 10px 12px; resize: none; line-height: 1.5; }
+.lbw_addr-default-row {
+    display: flex; align-items: center; gap: 8px; font-size: 14px; color: #666;
+    margin: 4px 0 18px;
+}
+.lbw_addr-default-row input { width: 16px; height: 16px; accent-color: #22c55e; }
+.lbw_addr-panel-ops { display: flex; gap: 12px; }
+.lbw_addr-panel-btn {
+    flex: 1; height: 42px; border: none; border-radius: 21px;
+    font-size: 15px; font-weight: 500; cursor: pointer;
+}
+.lbw_addr-cancel { background-color: #f3f4f6; color: #666; }
+.lbw_addr-save { background: linear-gradient(90deg, #22c55e, #4ade80); color: #fff; }
+
+.lbw_tab-bar {
     position: fixed; bottom: 0; left: 50%; transform: translateX(-50%);
     width: 100%; max-width: 480px; height: 62px;
     background-color: #fff; display: flex; justify-content: space-around; align-items: center;
     border-top: 1px solid #eee; z-index: 10;
 }
-.tab-bar a { text-decoration: none; color: inherit; -webkit-tap-highlight-color: transparent; }
-.tab-item {
+.lbw_tab-bar a { text-decoration: none; color: inherit; -webkit-tap-highlight-color: transparent; }
+.lbw_tab-item {
     display: flex; flex-direction: column; align-items: center; gap: 2px;
     font-size: 12px; color: #999;
 }
-.tab-item.active { color: #22c55e; }
-.tab-icon { font-size: 22px; }
+.lbw_tab-item.lbw_active { color: #22c55e; }
+.lbw_tab-icon { font-size: 22px; }
 
 /* === iconfont 下导航图标（类名含姓名缩写lwb，SVG方式） === */
-.tab-icon-lwb {
+.lbw_tab-icon-lwb {
     font-size: 22px;
     line-height: 1;
     font-style: normal;

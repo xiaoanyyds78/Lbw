@@ -1,3 +1,4 @@
+/* 姓名：柳博文 | 学号：24002120602 | 时间：2026-12-04 | 大模型：DeepSeek-V4.1-Flash */
 * {
     margin: 0;
     padding: 0;
@@ -9,7 +10,7 @@ body {
     background-color: #f7f8f9;
 }
 
-.app-container {
+.lbw_app-container {
     width: 100%;
     max-width: 480px;
     margin: 0 auto;
@@ -20,7 +21,7 @@ body {
 }
 
 /* 顶部导航栏 */
-.nav-header {
+.lbw_nav-header {
     height: 50px;
     background: linear-gradient(90deg, #22c55e, #4ade80);
     display: flex;
@@ -30,24 +31,24 @@ body {
     color: #ffffff;
 }
 
-.back-btn {
+.lbw_back-btn {
     font-size: 28px;
     color: #ffffff;
     text-decoration: none;
     line-height: 1;
 }
 
-.nav-title {
+.lbw_nav-title {
     font-size: 18px;
     font-weight: 500;
 }
 
-.cart-icon {
+.lbw_cart-icon {
     font-size: 20px;
 }
 
 /* 搜索栏 */
-.search-bar {
+.lbw_search-bar {
     margin: 12px;
     background-color: #ffffff;
     border-radius: 22px;
@@ -57,23 +58,36 @@ body {
     gap: 10px;
 }
 
-.search-bar .search-icon {
+.lbw_search-bar .lbw_search-icon {
     font-size: 16px;
 }
 
-.search-placeholder {
+.lbw_search-input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background-color: transparent;
+    font-size: 14px;
+    color: #333333;
+}
+
+.lbw_search-input::placeholder {
+    color: #999999;
+}
+
+.lbw_search-placeholder {
     font-size: 14px;
     color: #999999;
 }
 
 /* 分类标签 */
-.category-tabs {
+.lbw_category-tabs {
     display: flex;
     padding: 0 12px 12px;
     gap: 10px;
 }
 
-.cat-item {
+.lbw_cat-item {
     padding: 6px 16px;
     border-radius: 16px;
     background-color: #ffffff;
@@ -81,14 +95,14 @@ body {
     color: #666666;
 }
 
-.cat-item.active {
+.lbw_cat-item.lbw_active {
     background-color: #22c55e;
     color: #ffffff;
     font-weight: 500;
 }
 
 /* 促销Banner - 父相子绝 */
-.promo-banner {
+.lbw_promo-banner {
     margin: 0 12px 20px;
     background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
     border-radius: 16px;
@@ -101,7 +115,7 @@ body {
     overflow: hidden;
 }
 
-.promo-tag {
+.lbw_promo-tag {
     display: inline-block;
     background-color: #ef4444;
     font-size: 12px;
@@ -110,41 +124,41 @@ body {
     margin-bottom: 10px;
 }
 
-.promo-title {
+.lbw_promo-title {
     font-size: 22px;
     font-weight: 800;
     margin-bottom: 6px;
 }
 
-.promo-desc {
+.lbw_promo-desc {
     font-size: 13px;
     opacity: 0.9;
     margin-bottom: 12px;
 }
 
-.promo-price {
+.lbw_promo-price {
     display: flex;
     align-items: baseline;
     gap: 8px;
 }
 
-.price-now {
+.lbw_price-now {
     font-size: 24px;
     font-weight: 800;
 }
 
-.price-origin {
+.lbw_price-origin {
     font-size: 13px;
     text-decoration: line-through;
     opacity: 0.7;
 }
 
-.promo-cover {
+.lbw_promo-cover {
     font-size: 64px;
 }
 
 /* 板块标题 */
-.section-title {
+.lbw_section-title {
     display: flex;
     align-items: center;
     gap: 10px;
@@ -154,7 +168,7 @@ body {
     padding: 0 16px 12px;
 }
 
-.title-dot {
+.lbw_title-dot {
     width: 4px;
     height: 16px;
     background-color: #22c55e;
@@ -162,11 +176,11 @@ body {
 }
 
 /* 图书列表 */
-.book-list {
+.lbw_book-list {
     padding: 0 12px;
 }
 
-.book-card {
+.lbw_book-card {
     background-color: #ffffff;
     border-radius: 12px;
     padding: 14px;
@@ -178,7 +192,7 @@ body {
     -webkit-tap-highlight-color: transparent;
 }
 
-.book-cover {
+.lbw_book-cover {
     width: 80px;
     height: 110px;
     border-radius: 6px;
@@ -193,18 +207,18 @@ body {
     flex-shrink: 0;
 }
 
-.cover-a { background: linear-gradient(135deg, #3b82f6, #1d4ed8); }
-.cover-b { background: linear-gradient(135deg, #8b5cf6, #6d28d9); }
-.cover-c { background: linear-gradient(135deg, #f59e0b, #d97706); }
-.cover-d { background: linear-gradient(135deg, #06b6d4, #0891b2); }
+.lbw_cover-a { background: linear-gradient(135deg, #3b82f6, #1d4ed8); }
+.lbw_cover-b { background: linear-gradient(135deg, #8b5cf6, #6d28d9); }
+.lbw_cover-c { background: linear-gradient(135deg, #f59e0b, #d97706); }
+.lbw_cover-d { background: linear-gradient(135deg, #06b6d4, #0891b2); }
 
-.book-info {
+.lbw_book-info {
     flex: 1;
     display: flex;
     flex-direction: column;
 }
 
-.book-name {
+.lbw_book-name {
     font-size: 15px;
     color: #333333;
     line-height: 1.4;
@@ -215,32 +229,32 @@ body {
     overflow: hidden;
 }
 
-.book-author {
+.lbw_book-author {
     font-size: 12px;
     color: #999999;
     margin-bottom: 4px;
 }
 
-.book-sales {
+.lbw_book-sales {
     font-size: 12px;
     color: #999999;
     margin-bottom: 10px;
 }
 
-.book-bottom {
+.lbw_book-bottom {
     margin-top: auto;
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 
-.book-price {
+.lbw_book-price {
     font-size: 18px;
     font-weight: 700;
     color: #ef4444;
 }
 
-.buy-btn {
+.lbw_buy-btn {
     background-color: #22c55e;
     color: #ffffff;
     font-size: 12px;
@@ -249,7 +263,7 @@ body {
 }
 
 /* 底部导航栏 */
-.tab-bar {
+.lbw_tab-bar {
     position: fixed;
     bottom: 0;
     left: 50%;
@@ -265,13 +279,13 @@ body {
     z-index: 10;
 }
 
-.tab-bar a {
+.lbw_tab-bar a {
     text-decoration: none;
     color: inherit;
     -webkit-tap-highlight-color: transparent;
 }
 
-.tab-item {
+.lbw_tab-item {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -280,12 +294,12 @@ body {
     color: #999999;
 }
 
-.tab-icon {
+.lbw_tab-icon {
     font-size: 22px;
 }
 
 /* 二级功能导航 */
-.sub-nav {
+.lbw_sub-nav {
     display: flex;
     background-color: #ffffff;
     padding: 0 8px;
@@ -293,7 +307,7 @@ body {
     border-bottom: 1px solid #f0f0f0;
 }
 
-.sub-item {
+.lbw_sub-item {
     padding: 12px 14px;
     font-size: 14px;
     color: #666666;
@@ -303,12 +317,12 @@ body {
     -webkit-tap-highlight-color: transparent;
 }
 
-.sub-item.active {
+.lbw_sub-item.lbw_active {
     color: #22c55e;
     font-weight: 500;
 }
 
-.sub-item.active::after {
+.lbw_sub-item.lbw_active::after {
     content: "";
     position: absolute;
     bottom: 0;
@@ -321,7 +335,7 @@ body {
 }
 
 /* === iconfont 下导航图标（类名含姓名缩写lwb，SVG方式） === */
-.tab-icon-lwb {
+.lbw_tab-icon-lwb {
     font-size: 22px;
     line-height: 1;
     font-style: normal;

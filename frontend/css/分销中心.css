@@ -1,94 +1,113 @@
+/* 姓名：柳博文 | 学号：24002120602 | 时间：2026-12-04 | 大模型：DeepSeek-V4.1-Flash */
 * {
     margin: 0; padding: 0; box-sizing: border-box;
     font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
 }
 body { background-color: #f7f8f9; }
 
-.app-container {
+.lbw_app-container {
     width: 100%; max-width: 480px; margin: 0 auto;
     min-height: 100vh; background-color: #f7f8f9;
     position: relative; padding-bottom: 80px;
 }
 
-.nav-header {
+.lbw_nav-header {
     height: 50px;
     background: linear-gradient(90deg, #ef4444, #f87171);
     display: flex; align-items: center; justify-content: space-between;
     padding: 0 16px; color: #fff;
 }
-.back-btn { font-size: 28px; color: #fff; text-decoration: none; line-height: 1; }
-.nav-title { font-size: 18px; font-weight: 500; }
-.nav-right { font-size: 14px; }
+.lbw_back-btn { font-size: 28px; color: #fff; text-decoration: none; line-height: 1; }
+.lbw_nav-title { font-size: 18px; font-weight: 500; }
+.lbw_nav-right { font-size: 14px; }
 
-.income-banner {
+.lbw_income-banner {
     margin: 12px;
     background: linear-gradient(135deg, #ef4444 0%, #f97316 100%);
     border-radius: 16px; padding: 20px 16px; color: #fff;
 }
-.banner-label { font-size: 13px; opacity: 0.9; }
-.banner-num { font-size: 36px; font-weight: 800; margin: 8px 0 16px; }
-.withdraw-btn {
+.lbw_banner-label { font-size: 13px; opacity: 0.9; }
+.lbw_banner-num { font-size: 36px; font-weight: 800; margin: 8px 0 16px; }
+.lbw_withdraw-btn {
     background-color: #fff; color: #ef4444;
     border: none; padding: 8px 24px; border-radius: 20px;
     font-size: 14px; font-weight: 500;
 }
-.income-row {
+.lbw_income-row {
     display: flex; margin-top: 20px; padding-top: 16px;
     border-top: 1px solid rgba(255,255,255,0.2);
 }
-.income-item { flex: 1; text-align: center; }
-.income-val { font-size: 18px; font-weight: 700; }
-.income-name { font-size: 12px; opacity: 0.9; margin-top: 4px; }
+.lbw_income-item { flex: 1; text-align: center; }
+.lbw_income-val { font-size: 18px; font-weight: 700; }
+.lbw_income-name { font-size: 12px; opacity: 0.9; margin-top: 4px; }
 
-.section-title {
+.lbw_section-title {
     display: flex; align-items: center; gap: 10px;
     font-size: 16px; font-weight: 500; color: #333;
     padding: 16px 16px 12px;
 }
-.title-dot { width: 4px; height: 16px; background-color: #ef4444; border-radius: 2px; }
+.lbw_title-dot { width: 4px; height: 16px; background-color: #ef4444; border-radius: 2px; }
 
-.promo-grid {
+.lbw_promo-grid {
     display: grid; grid-template-columns: repeat(4, 1fr);
     gap: 10px; padding: 0 12px; margin-bottom: 8px;
 }
-.promo-card {
+.lbw_promo-card {
     background-color: #fff; border-radius: 12px; padding: 16px 8px;
     text-align: center;
 }
-.promo-icon { font-size: 28px; margin-bottom: 8px; }
-.promo-name { font-size: 12px; color: #333; }
+.lbw_promo-icon { font-size: 28px; margin-bottom: 8px; }
+.lbw_promo-name { font-size: 12px; color: #333; }
 
-.rule-card {
+.lbw_rule-card {
     margin: 0 12px; background-color: #fff; border-radius: 12px; padding: 16px;
 }
-.rule-item {
+.lbw_rule-item {
     display: flex; align-items: center; gap: 10px;
     font-size: 14px; color: #555; padding: 8px 0;
 }
-.rule-dot {
+.lbw_rule-dot {
     width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0;
 }
-.dot-orange { background-color: #f97316; }
-.dot-green { background-color: #22c55e; }
-.dot-blue { background-color: #3b82f6; }
-.dot-purple { background-color: #8b5cf6; }
+.lbw_dot-orange { background-color: #f97316; }
+.lbw_dot-green { background-color: #22c55e; }
+.lbw_dot-blue { background-color: #3b82f6; }
+.lbw_dot-purple { background-color: #8b5cf6; }
 
-.tab-bar {
+/* 收益明细面板 */
+.lbw_record-panel {
+    display: none; margin: 0 12px 12px; background-color: #fff;
+    border-radius: 12px; padding: 12px 16px;
+}
+.lbw_record-panel.lbw_show { display: block; }
+.lbw_record-title { font-size: 14px; font-weight: 600; color: #333; margin-bottom: 6px; }
+.lbw_record-item {
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 13px; color: #666; padding: 9px 0;
+    border-bottom: 1px solid #f5f5f5;
+}
+.lbw_record-item:last-child { border-bottom: none; }
+.lbw_record-name { color: #333; }
+.lbw_record-time { font-size: 11px; color: #aaa; margin-top: 2px; }
+.lbw_record-amount { font-size: 14px; font-weight: 600; color: #ef4444; }
+.lbw_record-status { font-size: 11px; color: #f59e0b; margin-left: 6px; }
+
+.lbw_tab-bar {
     position: fixed; bottom: 0; left: 50%; transform: translateX(-50%);
     width: 100%; max-width: 480px; height: 62px;
     background-color: #fff; display: flex; justify-content: space-around; align-items: center;
     border-top: 1px solid #eee; z-index: 10;
 }
-.tab-bar a { text-decoration: none; color: inherit; -webkit-tap-highlight-color: transparent; }
-.tab-item {
+.lbw_tab-bar a { text-decoration: none; color: inherit; -webkit-tap-highlight-color: transparent; }
+.lbw_tab-item {
     display: flex; flex-direction: column; align-items: center; gap: 2px;
     font-size: 12px; color: #999;
 }
-.tab-item.active { color: #ef4444; }
-.tab-icon { font-size: 22px; }
+.lbw_tab-item.lbw_active { color: #ef4444; }
+.lbw_tab-icon { font-size: 22px; }
 
 /* === iconfont 下导航图标（类名含姓名缩写lwb，SVG方式） === */
-.tab-icon-lwb {
+.lbw_tab-icon-lwb {
     font-size: 22px;
     line-height: 1;
     font-style: normal;

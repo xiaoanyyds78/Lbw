@@ -1,144 +1,149 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
+<!-- 姓名：柳博文 | 学号：24002120602 | 时间：2026-12-04 | 大模型：DeepSeek-V4.1-Flash -->
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>我的</title>
     <link rel="stylesheet" href="../css/我的.css">
+    <link rel="stylesheet" href="../css/lbw_mobile_frame.css">
     <link rel="stylesheet" href="../fonts/iconfont.css">
 </head>
-<body>
-    <div class="app-container">
+<body data-lbw-page="profile">
+    <div class="lbw_app-container">
         <!-- 用户信息区 -->
-        <div class="user-header">
-            <div class="setting-icon">⚙</div>
-            <div class="user-info">
-                <div class="avatar">👤</div>
-                <div class="phone">157****1647</div>
+        <div class="lbw_user-header">
+            <div class="lbw_setting-icon">⚙</div>
+            <div class="lbw_user-info">
+                <div class="lbw_avatar">👤</div>
+                <div class="lbw_phone" id="lbw_profile_phone">157****1647</div>
             </div>
-            <span class="sign-btn">📅 签到</span>
+            <span class="lbw_sign-btn" id="lbw_sign_btn">📅 签到</span>
         </div>
 
         <!-- 数据统计栏 -->
-        <div class="data-panel">
-            <a class="data-item" href="我的课程.html">
-                <div class="data-num">9</div>
-                <div class="data-label">我的课程</div>
+        <div class="lbw_data-panel">
+            <a class="lbw_data-item" href="我的课程.html">
+                <div class="lbw_data-num" id="lbw_stat_course">9</div>
+                <div class="lbw_data-label">我的课程</div>
             </a>
-            <div class="data-item">
-                <div class="data-num">0</div>
-                <div class="data-label">我的预约</div>
+            <div class="lbw_data-item">
+                <div class="lbw_data-num" id="lbw_stat_appointment">0</div>
+                <div class="lbw_data-label">我的预约</div>
             </div>
-            <div class="data-item">
-                <div class="data-num">3</div>
-                <div class="data-label">本周任务</div>
+            <div class="lbw_data-item">
+                <div class="lbw_data-num" id="lbw_stat_task">3</div>
+                <div class="lbw_data-label">本周任务</div>
             </div>
-            <div class="data-item">
-                <div class="data-num">2</div>
-                <div class="data-label">我的积分</div>
+            <div class="lbw_data-item">
+                <div class="lbw_data-num" id="lbw_stat_points">2</div>
+                <div class="lbw_data-label">我的积分</div>
             </div>
-            <div class="data-item">
-                <div class="data-num">0</div>
-                <div class="data-label">我的测评</div>
+            <div class="lbw_data-item">
+                <div class="lbw_data-num" id="lbw_stat_test">0</div>
+                <div class="lbw_data-label">我的测评</div>
             </div>
         </div>
 
         <!-- 学习模块 -->
-        <div class="section-card">
-            <div class="section-title">学习</div>
-            <div class="func-grid grid-3">
-                <a class="func-item" href="我的课程.html">
-                    <div class="func-icon">👥</div>
+        <div class="lbw_section-card">
+            <div class="lbw_section-title">学习</div>
+            <div class="lbw_func-grid lbw_grid-3">
+                <a class="lbw_func-item" href="我的课程.html">
+                    <div class="lbw_func-icon">👥</div>
                     <span>我的班级</span>
                 </a>
-                <a class="func-item" href="刷题.html">
-                    <div class="func-icon">📖</div>
+                <a class="lbw_func-item" href="刷题.html">
+                    <div class="lbw_func-icon">📖</div>
                     <span>我的作业</span>
                 </a>
-                <a class="func-item" href="模考.html">
-                    <div class="func-icon">📋</div>
+                <a class="lbw_func-item" href="模考.html">
+                    <div class="lbw_func-icon">📋</div>
                     <span>我的考试</span>
                 </a>
             </div>
         </div>
 
         <!-- 财富模块 -->
-        <div class="section-card">
-            <div class="section-title">财富</div>
-            <div class="func-grid grid-3">
-                <div class="func-item">
-                    <div class="func-icon">📑</div>
+        <div class="lbw_section-card">
+            <div class="lbw_section-title">财富</div>
+            <div class="lbw_func-grid lbw_grid-3">
+                <div class="lbw_func-item">
+                    <div class="lbw_func-icon">📑</div>
                     <span>我的订单</span>
                 </div>
-                <div class="func-item">
-                    <div class="func-icon">🎟️</div>
+                <div class="lbw_func-item">
+                    <div class="lbw_func-icon">🎟️</div>
                     <span>优惠券</span>
                 </div>
-                <div class="func-item">
-                    <div class="func-icon">💳</div>
+                <div class="lbw_func-item">
+                    <div class="lbw_func-icon">💳</div>
                     <span>学习卡</span>
                 </div>
             </div>
         </div>
 
         <!-- 其他模块 -->
-        <div class="section-card">
-            <div class="section-title">其他</div>
-            <div class="func-grid grid-4">
-                <a class="func-item" href="我的下载.html">
-                    <div class="func-icon">⬇️</div>
+        <div class="lbw_section-card">
+            <div class="lbw_section-title">其他</div>
+            <div class="lbw_func-grid lbw_grid-4">
+                <a class="lbw_func-item" href="我的下载.html">
+                    <div class="lbw_func-icon">⬇️</div>
                     <span>我的下载</span>
                 </a>
-                <a class="func-item" href="我的圈子.html">
-                    <div class="func-icon">🔶</div>
+                <a class="lbw_func-item" href="我的圈子.html">
+                    <div class="lbw_func-icon">🔶</div>
                     <span>我的圈子</span>
                 </a>
-                <a class="func-item" href="我的证书.html">
-                    <div class="func-icon">⭐</div>
+                <a class="lbw_func-item" href="我的证书.html">
+                    <div class="lbw_func-icon">⭐</div>
                     <span>我的证书</span>
                 </a>
-                <a class="func-item" href="分销中心.html">
-                    <div class="func-icon">🛍️</div>
+                <a class="lbw_func-item" href="分销中心.html">
+                    <div class="lbw_func-icon">🛍️</div>
                     <span>分销中心</span>
                 </a>
             </div>
-            <div class="func-grid grid-3 mt-20">
-                <a class="func-item" href="消息中心.html">
-                    <div class="func-icon msg-icon">
+            <div class="lbw_func-grid lbw_grid-3 lbw_mt-20">
+                <a class="lbw_func-item" href="消息中心.html">
+                    <div class="lbw_func-icon lbw_msg-icon">
                         💬
-                        <span class="red-dot"></span>
+                        <span class="lbw_red-dot" id="lbw_profile_msgdot"></span>
                     </div>
                     <span>消息中心</span>
                 </a>
-                <a class="func-item" href="地址管理.html">
-                    <div class="func-icon">📍</div>
+                <a class="lbw_func-item" href="地址管理.html">
+                    <div class="lbw_func-icon">📍</div>
                     <span>地址管理</span>
                 </a>
-                <a class="func-item" href="在线客服.html">
-                    <div class="func-icon">🎧</div>
+                <a class="lbw_func-item" href="在线客服.html">
+                    <div class="lbw_func-icon">🎧</div>
                     <span>在线客服</span>
                 </a>
             </div>
         </div>
 
         <!-- 底部导航栏 -->
-        <div class="tab-bar">
-            <a class="tab-item" href="首页.html"><i class="iconfont icon-shouye tab-icon-lwb"></i>
+        <div class="lbw_tab-bar">
+            <a class="lbw_tab-item" href="首页.html"><i class="iconfont icon-shouye lbw_tab-icon-lwb"></i>
                 <span>首页</span>
             </a>
-            <a class="tab-item" href="我的课程.html"><i class="iconfont icon-bofang tab-icon-lwb"></i>
+            <a class="lbw_tab-item" href="我的课程.html"><i class="iconfont icon-bofang lbw_tab-icon-lwb"></i>
                 <span>我的课程</span>
             </a>
-            <a class="tab-item" href="刷题.html"><i class="iconfont icon-bianji tab-icon-lwb"></i>
+            <a class="lbw_tab-item" href="刷题.html"><i class="iconfont icon-bianji lbw_tab-icon-lwb"></i>
                 <span>刷题</span>
             </a>
-            <a class="tab-item" href="模考.html"><i class="iconfont icon-duigoux tab-icon-lwb"></i>
+            <a class="lbw_tab-item" href="模考.html"><i class="iconfont icon-duigoux lbw_tab-icon-lwb"></i>
                 <span>模考</span>
             </a>
-            <a class="tab-item active" href="我的.html"><i class="iconfont icon-yonghu tab-icon-lwb"></i>
+            <a class="lbw_tab-item lbw_active" href="我的.html"><i class="iconfont icon-yonghu lbw_tab-icon-lwb"></i>
                 <span>我的</span>
             </a>
         </div>
     </div>
+    <!-- 页面动态数据 -->
+    <script src="../js/lbw_api.js"></script>
+    <script src="../js/lbw_profile.js"></script>
 </body>
 </html>

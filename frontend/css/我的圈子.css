@@ -1,3 +1,4 @@
+/* 姓名：柳博文 | 学号：24002120602 | 时间：2026-12-04 | 大模型：DeepSeek-V4.1-Flash */
 * {
     margin: 0;
     padding: 0;
@@ -7,81 +8,81 @@
 
 body { background-color: #f7f8f9; }
 
-.app-container {
+.lbw_app-container {
     width: 100%; max-width: 480px; margin: 0 auto;
     min-height: 100vh; background-color: #f7f8f9;
     position: relative; padding-bottom: 80px;
 }
 
-.nav-header {
+.lbw_nav-header {
     height: 50px;
     background: linear-gradient(90deg, #8b5cf6, #a855f7);
     display: flex; align-items: center; justify-content: space-between;
     padding: 0 16px; color: #ffffff;
 }
-.back-btn { font-size: 28px; color: #fff; text-decoration: none; line-height: 1; }
-.nav-title { font-size: 18px; font-weight: 500; }
-.nav-right { font-size: 14px; }
+.lbw_back-btn { font-size: 28px; color: #fff; text-decoration: none; line-height: 1; }
+.lbw_nav-title { font-size: 18px; font-weight: 500; }
+.lbw_nav-right { font-size: 14px; }
 
-.section-title {
+.lbw_section-title {
     display: flex; align-items: center; gap: 10px;
     font-size: 16px; font-weight: 500; color: #333;
     padding: 16px 16px 12px;
 }
-.title-dot { width: 4px; height: 16px; background-color: #8b5cf6; border-radius: 2px; }
+.lbw_title-dot { width: 4px; height: 16px; background-color: #8b5cf6; border-radius: 2px; }
 
-.circle-list { padding: 0 12px; }
+.lbw_circle-list { padding: 0 12px; }
 
-.circle-card {
+.lbw_circle-card {
     background-color: #fff; border-radius: 12px; padding: 14px;
     margin-bottom: 10px; display: flex; align-items: center; gap: 12px;
     position: relative;
 }
 
-.circle-avatar {
+.lbw_circle-avatar {
     width: 48px; height: 48px; border-radius: 12px;
     display: flex; align-items: center; justify-content: center;
     font-size: 20px; font-weight: bold; color: #fff; flex-shrink: 0;
 }
-.ava-1 { background: linear-gradient(135deg, #667eea, #764ba2); }
-.ava-2 { background: linear-gradient(135deg, #f093fb, #f5576c); }
-.ava-3 { background: linear-gradient(135deg, #4facfe, #00f2fe); }
-.ava-4 { background: linear-gradient(135deg, #43e97b, #38f9d7); }
-.ava-5 { background: linear-gradient(135deg, #fa709a, #fee140); }
-.ava-6 { background: linear-gradient(135deg, #30cfd0, #330867); }
+.lbw_ava-1 { background: linear-gradient(135deg, #667eea, #764ba2); }
+.lbw_ava-2 { background: linear-gradient(135deg, #f093fb, #f5576c); }
+.lbw_ava-3 { background: linear-gradient(135deg, #4facfe, #00f2fe); }
+.lbw_ava-4 { background: linear-gradient(135deg, #43e97b, #38f9d7); }
+.lbw_ava-5 { background: linear-gradient(135deg, #fa709a, #fee140); }
+.lbw_ava-6 { background: linear-gradient(135deg, #30cfd0, #330867); }
 
-.circle-info { flex: 1; }
-.circle-name { font-size: 15px; color: #333; margin-bottom: 4px; font-weight: 500; }
-.circle-meta { font-size: 12px; color: #999; }
+.lbw_circle-info { flex: 1; }
+.lbw_circle-name { font-size: 15px; color: #333; margin-bottom: 4px; font-weight: 500; }
+.lbw_circle-meta { font-size: 12px; color: #999; }
 
-.circle-badge {
+.lbw_circle-badge {
     position: absolute; top: 10px; right: 10px;
     background-color: #ef4444; color: #fff;
     font-size: 10px; padding: 2px 6px; border-radius: 8px;
 }
 
-.join-btn {
+.lbw_join-btn {
     background-color: #8b5cf6; color: #fff;
     font-size: 13px; padding: 6px 14px; border-radius: 16px;
     flex-shrink: 0;
 }
 
-.tab-bar {
+.lbw_tab-bar {
     position: fixed; bottom: 0; left: 50%; transform: translateX(-50%);
     width: 100%; max-width: 480px; height: 62px;
     background-color: #fff; display: flex; justify-content: space-around; align-items: center;
     border-top: 1px solid #eee; z-index: 10;
 }
-.tab-bar a { text-decoration: none; color: inherit; -webkit-tap-highlight-color: transparent; }
-.tab-item {
+.lbw_tab-bar a { text-decoration: none; color: inherit; -webkit-tap-highlight-color: transparent; }
+.lbw_tab-item {
     display: flex; flex-direction: column; align-items: center; gap: 2px;
     font-size: 12px; color: #999;
 }
-.tab-item.active { color: #8b5cf6; }
-.tab-icon { font-size: 22px; }
+.lbw_tab-item.lbw_active { color: #8b5cf6; }
+.lbw_tab-icon { font-size: 22px; }
 
 /* === iconfont 下导航图标（类名含姓名缩写lwb，SVG方式） === */
-.tab-icon-lwb {
+.lbw_tab-icon-lwb {
     font-size: 22px;
     line-height: 1;
     font-style: normal;

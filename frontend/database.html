@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<!-- 姓名：柳博文 | 学号：24002120602 | 时间：2026-12-04 | 大模型：DeepSeek-V4.1-Flash -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>数据库连接 | 乐学喵</title>
+    <link rel="stylesheet" href="css/database.css">
+</head>
+<body>
+    <main class="lbw_page">
+        <a class="lbw_back" href="index.html">← 返回项目导航</a>
+
+        <section class="lbw_panel">
+            <header class="lbw_panel_head">
+                <p class="lbw_tag">MySQL 连接测试</p>
+                <h1 class="lbw_title">数据库连接</h1>
+                <p class="lbw_desc">填写 MySQL 账号并测试连接，结果会同时输出到浏览器控制台。</p>
+            </header>
+
+            <form class="lbw_form" id="lbw_form" autocomplete="off">
+                <label class="lbw_field">
+                    <span class="lbw_label">用户名</span>
+                    <input class="lbw_input" id="lbw_user" name="user" type="text" value="root" placeholder="请输入数据库用户名" required>
+                </label>
+
+                <label class="lbw_field">
+                    <span class="lbw_label">密码</span>
+                    <input class="lbw_input" id="lbw_password" name="password" type="password" value="lbwyyds" placeholder="请输入数据库密码" required>
+                </label>
+
+                <button class="lbw_submit" id="lbw_submit" type="submit">连接数据库</button>
+            </form>
+
+            <div class="lbw_status" id="lbw_status" role="status" aria-live="polite"></div>
+
+            <ul class="lbw_tips">
+                <li>接口：POST /api/database/connect</li>
+                <li>服务：http://localhost:8602</li>
+            </ul>
+        </section>
+    </main>
+
+    <script src="js/database.js"></script>
+</body>
+</html>

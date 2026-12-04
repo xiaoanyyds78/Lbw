@@ -1,3 +1,4 @@
+/* 姓名：柳博文 | 学号：24002120602 | 时间：2026-12-04 | 大模型：DeepSeek-V4.1-Flash */
 * {
     margin: 0;
     padding: 0;
@@ -9,7 +10,7 @@ body {
     background-color: #f7f8f9;
 }
 
-.app-container {
+.lbw_app-container {
     width: 100%;
     max-width: 480px;
     margin: 0 auto;
@@ -20,7 +21,7 @@ body {
 }
 
 /* 顶部导航栏 */
-.nav-header {
+.lbw_nav-header {
     height: 50px;
     background: linear-gradient(90deg, #ff4b2b, #ff7a5c);
     display: flex;
@@ -30,24 +31,24 @@ body {
     color: #ffffff;
 }
 
-.back-btn {
+.lbw_back-btn {
     font-size: 28px;
     color: #ffffff;
     text-decoration: none;
     line-height: 1;
 }
 
-.nav-title {
+.lbw_nav-title {
     font-size: 18px;
     font-weight: 500;
 }
 
-.search-icon {
+.lbw_search-icon {
     font-size: 20px;
 }
 
 /* 学科标签栏 */
-.subject-tabs {
+.lbw_subject-tabs {
     display: flex;
     background-color: #ffffff;
     padding: 0 16px;
@@ -57,7 +58,7 @@ body {
     overflow-x: auto;
 }
 
-.subject-item {
+.lbw_subject-item {
     font-size: 15px;
     color: #666666;
     position: relative;
@@ -65,12 +66,12 @@ body {
     padding: 4px 0;
 }
 
-.subject-item.active {
+.lbw_subject-item.lbw_active {
     color: #ff4b2b;
     font-weight: 500;
 }
 
-.subject-item.active::after {
+.lbw_subject-item.lbw_active::after {
     content: "";
     position: absolute;
     bottom: -4px;
@@ -83,7 +84,7 @@ body {
 }
 
 /* 限时免费Banner - 父相子绝 */
-.banner-section {
+.lbw_banner-section {
     margin: 12px;
     background: linear-gradient(135deg, #ff6b6b 0%, #ff8e53 100%);
     border-radius: 16px;
@@ -96,7 +97,7 @@ body {
     color: #ffffff;
 }
 
-.banner-tag {
+.lbw_banner-tag {
     display: inline-block;
     background-color: #ffd34e;
     color: #d97706;
@@ -107,26 +108,26 @@ body {
     margin-bottom: 10px;
 }
 
-.banner-title {
+.lbw_banner-title {
     font-size: 22px;
     font-weight: 800;
     margin-bottom: 8px;
 }
 
-.banner-desc {
+.lbw_banner-desc {
     font-size: 13px;
     opacity: 0.9;
     margin-bottom: 12px;
 }
 
-.banner-meta {
+.lbw_banner-meta {
     display: flex;
     gap: 16px;
     font-size: 12px;
     opacity: 0.9;
 }
 
-.banner-cover {
+.lbw_banner-cover {
     width: 90px;
     height: 90px;
     background-color: rgba(255,255,255,0.25);
@@ -142,7 +143,7 @@ body {
 }
 
 /* 板块标题 */
-.section-title {
+.lbw_section-title {
     display: flex;
     align-items: center;
     gap: 10px;
@@ -152,7 +153,7 @@ body {
     padding: 16px 16px 12px;
 }
 
-.title-dot {
+.lbw_title-dot {
     width: 4px;
     height: 16px;
     background-color: #ff4b2b;
@@ -160,11 +161,11 @@ body {
 }
 
 /* 课程列表 */
-.course-list {
+.lbw_course-list {
     padding: 0 12px;
 }
 
-.course-card {
+.lbw_course-card {
     background-color: #ffffff;
     border-radius: 12px;
     padding: 14px;
@@ -177,7 +178,7 @@ body {
 }
 
 /* 课程封面 - 父相子绝 */
-.course-cover {
+.lbw_course-cover {
     width: 110px;
     height: 80px;
     border-radius: 8px;
@@ -189,12 +190,12 @@ body {
     color: #ffffff;
 }
 
-.cover-1 { background: linear-gradient(135deg, #667eea, #764ba2); }
-.cover-2 { background: linear-gradient(135deg, #f093fb, #f5576c); }
-.cover-3 { background: linear-gradient(135deg, #4facfe, #00f2fe); }
-.cover-4 { background: linear-gradient(135deg, #43e97b, #38f9d7); }
+.lbw_cover-1 { background: linear-gradient(135deg, #667eea, #764ba2); }
+.lbw_cover-2 { background: linear-gradient(135deg, #f093fb, #f5576c); }
+.lbw_cover-3 { background: linear-gradient(135deg, #4facfe, #00f2fe); }
+.lbw_cover-4 { background: linear-gradient(135deg, #43e97b, #38f9d7); }
 
-.free-tag {
+.lbw_free-tag {
     position: absolute;
     top: 0;
     left: 0;
@@ -205,21 +206,21 @@ body {
     border-radius: 8px 0 8px 0;
 }
 
-.cover-text {
+.lbw_cover-text {
     font-size: 17px;
     font-weight: bold;
     text-align: center;
     line-height: 1.3;
 }
 
-.course-info {
+.lbw_course-info {
     flex: 1;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
 }
 
-.course-name {
+.lbw_course-name {
     font-size: 15px;
     color: #333333;
     line-height: 1.4;
@@ -229,7 +230,7 @@ body {
     overflow: hidden;
 }
 
-.course-meta {
+.lbw_course-meta {
     display: flex;
     gap: 12px;
     font-size: 12px;
@@ -237,13 +238,13 @@ body {
     margin: 6px 0;
 }
 
-.course-progress {
+.lbw_course-progress {
     display: flex;
     align-items: center;
     gap: 8px;
 }
 
-.progress-bar {
+.lbw_progress-bar {
     flex: 1;
     height: 4px;
     background-color: #eeeeee;
@@ -251,20 +252,20 @@ body {
     overflow: hidden;
 }
 
-.progress-inner {
+.lbw_progress-inner {
     height: 100%;
     background: linear-gradient(90deg, #ff4b2b, #ff7a5c);
     border-radius: 2px;
 }
 
-.progress-text {
+.lbw_progress-text {
     font-size: 11px;
     color: #999999;
     flex-shrink: 0;
 }
 
 /* 底部导航栏 */
-.tab-bar {
+.lbw_tab-bar {
     position: fixed;
     bottom: 0;
     left: 50%;
@@ -280,13 +281,13 @@ body {
     z-index: 10;
 }
 
-.tab-bar a {
+.lbw_tab-bar a {
     text-decoration: none;
     color: inherit;
     -webkit-tap-highlight-color: transparent;
 }
 
-.tab-item {
+.lbw_tab-item {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -295,12 +296,12 @@ body {
     color: #999999;
 }
 
-.tab-icon {
+.lbw_tab-icon {
     font-size: 22px;
 }
 
 /* 二级功能导航 */
-.sub-nav {
+.lbw_sub-nav {
     display: flex;
     background-color: #ffffff;
     padding: 0 8px;
@@ -308,7 +309,7 @@ body {
     border-bottom: 1px solid #f0f0f0;
 }
 
-.sub-item {
+.lbw_sub-item {
     padding: 12px 14px;
     font-size: 14px;
     color: #666666;
@@ -318,12 +319,12 @@ body {
     -webkit-tap-highlight-color: transparent;
 }
 
-.sub-item.active {
+.lbw_sub-item.lbw_active {
     color: #ff4b2b;
     font-weight: 500;
 }
 
-.sub-item.active::after {
+.lbw_sub-item.lbw_active::after {
     content: "";
     position: absolute;
     bottom: 0;
@@ -336,7 +337,7 @@ body {
 }
 
 /* === iconfont 下导航图标（类名含姓名缩写lwb，SVG方式） === */
-.tab-icon-lwb {
+.lbw_tab-icon-lwb {
     font-size: 22px;
     line-height: 1;
     font-style: normal;
