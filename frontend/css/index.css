@@ -1,0 +1,221 @@
+/* 姓名：柳博文 | 学号：24002120602 | 时间：2026-12-04 | 大模型：DeepSeek-V4.1-Flash */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --lbw_bg_deep: #070b18;
+    --lbw_bg_mid: #101935;
+    --lbw_cyan: #4cc9f0;
+    --lbw_violet: #7b61ff;
+    --lbw_text: #eef2ff;
+    --lbw_text_dim: #9aa7c7;
+    --lbw_line: rgba(140, 168, 255, 0.18);
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(1100px 620px at 12% -10%, rgba(123, 97, 255, 0.28), transparent 60%),
+        radial-gradient(900px 560px at 92% 4%, rgba(76, 201, 240, 0.2), transparent 62%),
+        linear-gradient(180deg, var(--lbw_bg_mid) 0%, var(--lbw_bg_deep) 68%);
+    color: var(--lbw_text);
+    font-family: "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+.lbw_canvas {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.lbw_main {
+    position: relative;
+    z-index: 1;
+    width: min(1180px, 92vw);
+    margin: 0 auto;
+    padding: 72px 0 56px;
+}
+
+.lbw_hero {
+    margin-bottom: 64px;
+}
+
+.lbw_tag {
+    display: inline-block;
+    padding: 7px 16px;
+    border: 1px solid var(--lbw_line);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--lbw_cyan);
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.lbw_title {
+    margin: 22px 0 10px;
+    font-size: clamp(46px, 7vw, 82px);
+    font-weight: 800;
+    letter-spacing: 4px;
+    line-height: 1.05;
+    background: linear-gradient(100deg, #ffffff 8%, var(--lbw_cyan) 46%, var(--lbw_violet) 92%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.lbw_subtitle {
+    color: var(--lbw_text_dim);
+    font-size: 17px;
+    letter-spacing: 2px;
+}
+
+.lbw_meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 28px;
+    list-style: none;
+}
+
+.lbw_meta li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 18px;
+    border: 1px solid var(--lbw_line);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.03);
+    font-size: 14px;
+}
+
+.lbw_meta_label {
+    color: var(--lbw_text_dim);
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.lbw_section {
+    margin-bottom: 52px;
+}
+
+.lbw_section_title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: var(--lbw_text_dim);
+}
+
+.lbw_section_title::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, var(--lbw_line), transparent);
+}
+
+.lbw_grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 16px;
+}
+
+.lbw_card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 22px 22px 24px;
+    border: 1px solid var(--lbw_line);
+    border-radius: 16px;
+    background: linear-gradient(160deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0.015));
+    backdrop-filter: blur(10px);
+    text-decoration: none;
+    color: inherit;
+    overflow: hidden;
+    transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+}
+
+.lbw_card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(240px 160px at 84% -20%, rgba(76, 201, 240, 0.24), transparent 70%);
+    opacity: 0;
+    transition: opacity 0.28s ease;
+}
+
+.lbw_card:hover,
+.lbw_card:focus-visible {
+    transform: translateY(-5px);
+    border-color: rgba(124, 160, 255, 0.55);
+    box-shadow: 0 18px 40px -18px rgba(76, 201, 240, 0.5);
+    outline: none;
+}
+
+.lbw_card:hover::before,
+.lbw_card:focus-visible::before {
+    opacity: 1;
+}
+
+.lbw_card_index {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: var(--lbw_cyan);
+    opacity: 0.8;
+}
+
+.lbw_card_name {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.lbw_card_desc {
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--lbw_text_dim);
+}
+
+.lbw_footer {
+    padding-top: 26px;
+    border-top: 1px solid var(--lbw_line);
+    text-align: center;
+    font-size: 13px;
+    letter-spacing: 1px;
+    color: var(--lbw_text_dim);
+}
+
+@media (max-width: 640px) {
+    .lbw_main {
+        padding-top: 48px;
+    }
+
+    .lbw_grid {
+        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+        gap: 12px;
+    }
+
+    .lbw_card {
+        padding: 18px 16px 20px;
+    }
+
+    .lbw_card_name {
+        font-size: 17px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .lbw_card {
+        transition: none;
+    }
+}

@@ -1,0 +1,13 @@
+# 依赖目录
+node_modules/
+
+# 环境变量（含数据库凭据，禁止提交）
+.env
+.env.*
+
+# 日志与系统缓存
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.screenshots/
